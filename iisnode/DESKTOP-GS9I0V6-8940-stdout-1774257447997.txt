@@ -1,0 +1,3252 @@
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /project/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"*/*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"c0dae-VBLLPuq2Y2+8GsN3VY8usUye1WI\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /employee/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /employeedata/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"1af42-RncHFSHk7i4oQXkCKAP8hzumThE\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employeedata/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /Uploads/employeeData/1755947798517-WhatsApp%20Image%202025-07-02%20at%204.05.58%20PM.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-modified-since":"Sat, 23 Aug 2025 11:16:38 GMT","if-none-match":"W/\"17a58-198d6a51039\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"cross-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","sec-fetch-storage-access":"active","priority":"i","x-original-url":"/Uploads/employeeData/1755947798517-WhatsApp%20Image%202025-07-02%20at%204.05.58%20PM.jpeg"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /project/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"*/*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"c0dae-VBLLPuq2Y2+8GsN3VY8usUye1WI\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /quotation/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"725f49-BYSFZFnqB13RWjAkvPRkQzzyCcs\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/quotation/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /quotation/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"726866-9GRt9HezIe58J2GfcAL12cfUn20\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/quotation/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"harshit@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"c0dae-VBLLPuq2Y2+8GsN3VY8usUye1WI\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"harshit@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /invoice/getall from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"892b7-C170uZhdJzv8QSLEaVEwId5eVKU\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"harshit@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/invoice/getall"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project_execution/get-all-projects from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"4474-hxcRxUeSJG1YmhjX+3t+LlSBzcM\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"harshit@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project_execution/get-all-projects"}
+Request received: /get-all-projects at 2026-03-23T09:17:30.485Z
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /Vendor/GetVendor from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"5e024-SR6W4Yi6C3tmorWbbr88rinzBBk\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"harshit@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/Vendor/GetVendor"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"harshit@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /quotation/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"725f49-BYSFZFnqB13RWjAkvPRkQzzyCcs\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"harshit@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/quotation/getAll"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_0-1774254712078-922753564.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_0-1774254712078-922753564.jpeg"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_1-1774254712170-347107292.png from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_1-1774254712170-347107292.png"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_0-1771482838614-852795282.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-modified-since":"Thu, 19 Feb 2026 06:33:58 GMT","if-none-match":"W/\"140ee-19c749af669\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_0-1771482838614-852795282.jpeg"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_5-1774254715300-14299811.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_5-1774254715300-14299811.jpeg"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_2-1774254713513-974578894.png from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_2-1774254713513-974578894.png"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_0-1771677233017-22582634.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_0-1771677233017-22582634.jpeg"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /Vendor/GetVendor from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"5e024-SR6W4Yi6C3tmorWbbr88rinzBBk\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/Vendor/GetVendor"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_1-1771677233023-683364727.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_1-1771677233023-683364727.jpeg"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /quotation/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"726866-9GRt9HezIe58J2GfcAL12cfUn20\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/quotation/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: POST /api/task/get from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"34","content-type":"application/json","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","user-email":"harshit@pragyavani.com","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/api/task/get"}
+POST /task/get {
+  body: { email: 'harshit@pragyavani.com' },
+  headers: {
+    connection: 'keep-alive',
+    'content-length': '34',
+    'content-type': 'application/json',
+    accept: 'application/json, text/plain, */*',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjE5MywiZW1haWwiOiJoYXJzaGl0QHByYWd5YXZhbmkuY29tIiwicm9sZSI6ImVtcGxveWVlIiwiYWNjZXNzQWxsb3dlZCI6eyJEYXNoYm9hcmQiOlsidmlldyJdLCJTZXJ2aWNlVmVuZG9yIjpbInZpZXciLCJlZGl0Il0sIlBheW1lbnRSZXF1ZXN0IjpbInZpZXciLCJlZGl0Il0sIlByb2plY3QiOlsidmlldyIsImVkaXQiXSwiUXVvdGF0aW9uIjpbInZpZXciLCJlZGl0Il0sIldjYyI6WyJ2aWV3IiwiZWRpdCJdLCJDaGFsbGFuIjpbInZpZXciLCJlZGl0Il0sIlZpc2l0U2l0ZSI6WyJ2aWV3IiwiZWRpdCJdLCJNYXRlcmlhbFZlbmRvciI6WyJ2aWV3IiwiZWRpdCJdLCJWZW5kb3IiOlsidmlldyIsImVkaXQiXSwiQ3VzdG9tZXJQb3J0YWwiOlsidmlldyIsImVkaXQiXSwiQ3VzdG9tZXJzIjpbXSwiaW52b2ljZSI6WyJ2aWV3IiwiZWRpdCJdLCJTdG9jayI6W10sIlBlcmZvcm1hbmNlUmV2aWV3IjpbInZpZXciLCJlZGl0Il0sIlB1cmNoYXNlIjpbInZpZXciLCJlZGl0Il19LCJpYXQiOjE3NzQyNDE4MDcsImV4cCI6MTc3NDMyODIwN30.NdIPirYkazM3zzLlxtqWAc84EoYkWtaDycN2p6yyT2I',
+    host: 'backapi.pragyacode.com',
+    referer: 'https://admin.pragyacode.com/',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36',
+    'sec-ch-ua-platform': '"Windows"',
+    'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Google Chrome";v="146"',
+    'sec-ch-ua-mobile': '?0',
+    'user-email': 'harshit@pragyavani.com',
+    origin: 'https://admin.pragyacode.com',
+    'sec-fetch-site': 'same-site',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    priority: 'u=1, i',
+    'x-original-url': '/api/task/get'
+  }
+}
+Database connected
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /attendances/get from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"1c4efc-CP4lJwWabTf5fwduy1QzMSwPAWQ\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"harshit@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/attendances/get"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /invoice/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"892b7-C170uZhdJzv8QSLEaVEwId5eVKU\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"harshit@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/invoice/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"harshit@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+Tasks retrieved [
+  {
+    id: 5741,
+    formattedTaskId: 'TASK741',
+    name: 'Align technician for CCTV, IDS & AMC Morbi_',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-18T11:03:14.770Z,
+    comment: null
+  },
+  {
+    id: 5742,
+    formattedTaskId: 'TASK742',
+    name: 'Align technician for DVR check Haldi_pada',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-18T11:03:14.780Z,
+    comment: null
+  },
+  {
+    id: 5745,
+    formattedTaskId: 'TASK745',
+    name: 'Align technician for CCTV Cochin_RO',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-18T11:03:19.370Z,
+    comment: null
+  },
+  {
+    id: 5748,
+    formattedTaskId: 'TASK748',
+    name: 'Complete Configuration of Material of limelight Gwalior ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-18T11:03:19.383Z,
+    comment: null
+  },
+  {
+    id: 5754,
+    formattedTaskId: 'TASK754',
+    name: 'Complete documentation for existing vender ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-18T11:03:19.603Z,
+    comment: null
+  },
+  {
+    id: 5783,
+    formattedTaskId: 'TASK783',
+    name: 'On board kerla flipkart location ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-19T11:00:48.360Z,
+    comment: null
+  },
+  {
+    id: 5784,
+    formattedTaskId: 'TASK784',
+    name: 'Create atleast two project id existing kerla AMC',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-19T11:00:48.367Z,
+    comment: null
+  },
+  {
+    id: 5785,
+    formattedTaskId: 'TASK785',
+    name: 'Take training for MRF network devices setup',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-19T11:00:48.373Z,
+    comment: null
+  },
+  {
+    id: 5786,
+    formattedTaskId: 'TASK786',
+    name: 'Gate handover for document related training',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-19T11:00:48.377Z,
+    comment: 'its not be complete and i will do recently ASAP'
+  },
+  {
+    id: 5787,
+    formattedTaskId: 'TASK787',
+    name: 'Align technician for cctv thenjipalam HUB_TJI',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-19T11:00:48.383Z,
+    comment: 'align on 28 june and will do the complete work \n'
+  },
+  {
+    id: 5823,
+    formattedTaskId: 'TASK823',
+    name: 'Create 3 PID for kerla visit ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-20T11:06:59.750Z,
+    comment: null
+  },
+  {
+    id: 5824,
+    formattedTaskId: 'TASK824',
+    name: 'HSR bangaluru complete cctv installation ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-20T11:06:59.790Z,
+    comment: null
+  },
+  {
+    id: 5825,
+    formattedTaskId: 'TASK825',
+    name: 'AMC visit for kerla location No. 9/67 A, South Puthalam, Near Juma Masjid Areekode, Malappuram District, Kerala-673639',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-20T11:06:59.793Z,
+    comment: null
+  },
+  {
+    id: 5826,
+    formattedTaskId: 'TASK826',
+    name: 'align technician for AMC visit KannurHub_KAN  Safiyas Tower, Near Alavi Masjid, Chirakkal PO, Manal, Kannur-Kerala 670011',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-20T11:06:59.800Z,
+    comment: 'technician will visit on monday and work will start ASAP'
+  },
+  {
+    id: 5827,
+    formattedTaskId: 'TASK827',
+    name: 'Align technician for AMC visit ThalasseryHub_THL Sy 33/4b & 32/14a, Kolasseri Road, Koduvally, Thalassery, Kerala- 670101',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-20T11:06:59.803Z,
+    comment: null
+  },
+  {
+    id: 5914,
+    formattedTaskId: 'TASK914',
+    name: 'Complication of material limelight patana location',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-21T11:13:11.690Z,
+    comment: "due to AMC visit , we can't complete we done ASAP"
+  },
+  {
+    id: 5915,
+    formattedTaskId: 'TASK915',
+    name: 'Align technician for AMC PuthiyangadiHub_PTG Sy No. 98/2. Niruvampuram, Ezhome Village, Payyannur taluk, Kannur District, Kerala- 670303',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-21T11:13:11.700Z,
+    comment: null
+  },
+  {
+    id: 5916,
+    formattedTaskId: 'TASK916',
+    name: 'Training for rectification work',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-21T11:13:11.703Z,
+    comment: "due to AMC visit we can't done but we will do fastly "
+  },
+  {
+    id: 5917,
+    formattedTaskId: 'TASK917',
+    name: 'Align for technician for ThaliparambaHub_KAN Sy.no. 409/131,116,129, Situated on NH66, Bakkalam, Kanul PO, Kannur, Kerala - 670567',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-21T11:13:11.707Z,
+    comment: 'will align on tuesday and will complete the work ASAP'
+  },
+  {
+    id: 5918,
+    formattedTaskId: 'TASK918',
+    name: 'Align for technician for No. PadiyoorHub_PDR  13/234-A, B, C. Padiyur, Irikkur-Iritty Rd, Kannur District, Kerala - 670593',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-21T11:13:11.710Z,
+    comment: null
+  },
+  {
+    id: 5936,
+    formattedTaskId: 'TASK936',
+    name: 'Align technician for AMC ThalasseryHub_THL  Sy 33/4b & 32/14a, Kolasseri Road, Koduvally, Thalassery, Kerala- 670101',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-23T10:42:34.753Z,
+    comment: null
+  },
+  {
+    id: 5937,
+    formattedTaskId: 'TASK937',
+    name: 'HSR bangaluru CCTV full installation ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-23T10:42:34.757Z,
+    comment: null
+  },
+  {
+    id: 5938,
+    formattedTaskId: 'TASK938',
+    name: 'Align for Rectification of ThamarasseryHub_TEY  kerala site location  ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-23T10:42:34.760Z,
+    comment: null
+  },
+  {
+    id: 5939,
+    formattedTaskId: 'TASK939',
+    name: 'limelight patana configuration metarial ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-23T10:42:34.760Z,
+    comment: null
+  },
+  {
+    id: 6042,
+    formattedTaskId: 'TASK042',
+    name: 'today complete the HSR banguluru full cctv installation ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-24T10:47:00.940Z,
+    comment: null
+  },
+  {
+    id: 6043,
+    formattedTaskId: 'TASK043',
+    name: 'Align technician for rectification PadiyoorHub_PDR',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-24T10:47:00.940Z,
+    comment: 'align for next week and will do the work ASAP for the location '
+  },
+  {
+    id: 6044,
+    formattedTaskId: 'TASK044',
+    name: 'Flipkart training compleition today',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-24T10:47:00.947Z,
+    comment: null
+  },
+  {
+    id: 6107,
+    formattedTaskId: 'TASK107',
+    name: 'check work complication to the hub incharge of patana limelight hub',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-25T10:49:33.697Z,
+    comment: 'at 2 july we do the work of cctv full installation and complete'
+  },
+  {
+    id: 6108,
+    formattedTaskId: 'TASK108',
+    name: 'check the work complication to the hub incharge of rajkot limelight  hub',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-25T10:49:33.700Z,
+    comment: '20 - 25 july will do the work of cctv full installation and complete '
+  },
+  {
+    id: 6109,
+    formattedTaskId: 'TASK109',
+    name: 'align technician for kannur hub Safiyas Tower, Near Alavi Masjid, Chirakkal PO, Manal, Kannur-Kerala 670011',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-25T10:49:33.710Z,
+    comment: 'no response to the technician and we align new technician for the AMC'
+  },
+  {
+    id: 6111,
+    formattedTaskId: 'TASK111',
+    name: 'Align technician for AMC at ThaliparambaHub_KAN',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-25T10:49:33.717Z,
+    comment: 'will do the complete work on SAT for AMC ASAP and do the work'
+  },
+  {
+    id: 6147,
+    formattedTaskId: 'TASK147',
+    name: 'align technician for AMC at PadiyoorHub_PDR',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-26T10:28:49.913Z,
+    comment: 'align for 28 june and he will done the complete work '
+  },
+  {
+    id: 6148,
+    formattedTaskId: 'TASK148',
+    name: 'Align technician for AMC at ThaliparambaHub_KAN',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-26T10:28:49.917Z,
+    comment: null
+  },
+  {
+    id: 6149,
+    formattedTaskId: 'TASK149',
+    name: 'Align technician for AMC at  PuthiyangadiHub_PTG',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-26T10:28:49.917Z,
+    comment: 'it is the pending form the FSCC center further we align a technician '
+  },
+  {
+    id: 6150,
+    formattedTaskId: 'TASK150',
+    name: 'Align technician for AMC at  ThaliparambaHub_KAN',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-26T10:28:49.920Z,
+    comment: null
+  },
+  {
+    id: 6151,
+    formattedTaskId: 'TASK151',
+    name: 'Align technician for AMC at PadiyoorHub_PDR',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-26T10:28:49.920Z,
+    comment: 'align for 27 - 28 for the complete work and ASAP '
+  },
+  {
+    id: 7158,
+    formattedTaskId: 'TASK158',
+    name: 'AMC visit at (NanmindaHub_NMA) hub',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-27T10:42:44.727Z,
+    comment: null
+  },
+  {
+    id: 7159,
+    formattedTaskId: 'TASK159',
+    name: 'AMC & Rectification at ThaliparambaHub_KAN',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-27T10:42:44.730Z,
+    comment: 'align on saturday to do the AMC and complete the work'
+  },
+  {
+    id: 7160,
+    formattedTaskId: 'TASK160',
+    name: 'Rectification work at KannurHub_KAN ',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-27T10:42:44.737Z,
+    comment: 'align on monday and complete the work & AMC work '
+  },
+  {
+    id: 7249,
+    formattedTaskId: 'TASK249',
+    name: 'Align technician for AMC at ThaliparambaHub_KAN ',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-28T12:46:33.163Z,
+    comment: 'align on monday for the AMC and rectification ASAP or complete'
+  },
+  {
+    id: 7250,
+    formattedTaskId: 'TASK250',
+    name: 'Align technician for AMC at ThenjipalamHub_TJI ',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-28T12:46:33.167Z,
+    comment: 'today some work are complete and remaining work complete on monday ASAP'
+  },
+  {
+    id: 7251,
+    formattedTaskId: 'TASK251',
+    name: 'Complete the self training of AMC & Rectification',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-28T12:46:33.173Z,
+    comment: null
+  },
+  {
+    id: 7252,
+    formattedTaskId: 'TASK252',
+    name: 'Align technician for AMC at pending work',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-28T12:46:33.180Z,
+    comment: null
+  },
+  {
+    id: 8198,
+    formattedTaskId: 'TASK198',
+    name: 'Flipkart participation for training of IDS rectification , improving & understanding skill',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-30T11:00:35.890Z,
+    comment: null
+  },
+  {
+    id: 8200,
+    formattedTaskId: 'TASK200',
+    name: 'Align technician for AMC PadiyoorHub_PDR',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-30T11:00:35.910Z,
+    comment: 'ALIGN FOR TUESDAY AND COMPLETE THE WORK ASAP AND DONE THE WORK\n'
+  },
+  {
+    id: 8201,
+    formattedTaskId: 'TASK201',
+    name: 'Training of self improving with team for AMC & RECTIFICATION ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-30T11:00:35.920Z,
+    comment: null
+  },
+  {
+    id: 8206,
+    formattedTaskId: 'TASK206',
+    name: 'Training of self improving with team for AMC & RECTIFICATION ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-30T11:00:39.443Z,
+    comment: null
+  },
+  {
+    id: 8207,
+    formattedTaskId: 'TASK207',
+    name: 'Align technician for AMC visit pendding location',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-06-30T11:00:39.447Z,
+    comment: null
+  },
+  {
+    id: 8358,
+    formattedTaskId: 'TASK358',
+    name: 'Self training of configuration CCTV step by step ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-01T13:44:56.140Z,
+    comment: null
+  },
+  {
+    id: 8359,
+    formattedTaskId: 'TASK359',
+    name: 'Self training of AMC visit work step by step ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-01T13:44:56.150Z,
+    comment: null
+  },
+  {
+    id: 8360,
+    formattedTaskId: 'TASK360',
+    name: 'Self training of rectification work ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-01T13:44:56.160Z,
+    comment: null
+  },
+  {
+    id: 8361,
+    formattedTaskId: 'TASK361',
+    name: 'Texecom material configuration training ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-01T13:44:56.170Z,
+    comment: null
+  },
+  {
+    id: 8362,
+    formattedTaskId: 'TASK362',
+    name: 'Securico material CCTV training ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-01T13:44:56.173Z,
+    comment: null
+  },
+  {
+    id: 9439,
+    formattedTaskId: 'TASK439',
+    name: 'HSR Bangalore work complication CCTV full installlation ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-03T11:15:01.537Z,
+    comment: null
+  },
+  {
+    id: 9440,
+    formattedTaskId: 'TASK440',
+    name: 'Rectification work at  ThaliparambaHub_KAN ',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-03T11:15:01.540Z,
+    comment: 'some work will complete and some done on wednesday 9 july '
+  },
+  {
+    id: 9441,
+    formattedTaskId: 'TASK441',
+    name: 'Align technician for AMC visit at PadiyoorHub_PDR',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-03T11:15:01.543Z,
+    comment: 'he is go on thursday and he will complete the work ASAP'
+  },
+  {
+    id: 9442,
+    formattedTaskId: 'TASK442',
+    name: 'Self training of CCTV configuration texecom ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-03T11:15:01.543Z,
+    comment: null
+  },
+  {
+    id: 9443,
+    formattedTaskId: 'TASK443',
+    name: 'Self training of CCTV configuration hikivision ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-03T11:15:01.547Z,
+    comment: null
+  },
+  {
+    id: 9504,
+    formattedTaskId: 'TASK504',
+    name: 'Hand over WCC Sign HSR banglore CCTV full installation ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-04T10:38:54.033Z,
+    comment: 'installation done but handover will be on monday'
+  },
+  {
+    id: 9505,
+    formattedTaskId: 'TASK505',
+    name: 'Patana site check work completion and align technician ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-04T10:38:54.037Z,
+    comment: null
+  },
+  {
+    id: 9506,
+    formattedTaskId: 'TASK506',
+    name: 'training for patana limelight site con',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-04T10:38:54.040Z,
+    comment: null
+  },
+  {
+    id: 9507,
+    formattedTaskId: 'TASK507',
+    name: 'Checking the work completion of HSR banglore ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-04T10:38:54.047Z,
+    comment: 'done the work and handover will on monday'
+  },
+  {
+    id: 9508,
+    formattedTaskId: 'TASK508',
+    name: 'align technician for the AMC at pending site  ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-04T10:38:54.050Z,
+    comment: '\n'
+  },
+  {
+    id: 9571,
+    formattedTaskId: 'TASK571',
+    name: 'Align technician at Patna limelight site & configuration ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-05T10:57:53.780Z,
+    comment: null
+  },
+  {
+    id: 9572,
+    formattedTaskId: 'TASK572',
+    name: 'Self training of AMC by himself',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-05T10:57:53.783Z,
+    comment: null
+  },
+  {
+    id: 9573,
+    formattedTaskId: 'TASK573',
+    name: 'Self training of rectification by himself',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-05T10:57:53.797Z,
+    comment: null
+  },
+  {
+    id: 9574,
+    formattedTaskId: 'TASK574',
+    name: 'training of hikivision material configuration by himself ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-05T10:57:53.797Z,
+    comment: null
+  },
+  {
+    id: 9575,
+    formattedTaskId: 'TASK575',
+    name: 'Self training of hikvision by himself',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-05T10:57:53.800Z,
+    comment: null
+  },
+  {
+    id: 9606,
+    formattedTaskId: 'TASK606',
+    name: 'Configuration limelight patna material training complication ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-07T10:39:59.090Z,
+    comment: null
+  },
+  {
+    id: 9607,
+    formattedTaskId: 'TASK607',
+    name: 'align technician limelight patna for the CCTV full installation ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-07T10:39:59.093Z,
+    comment: null
+  },
+  {
+    id: 9608,
+    formattedTaskId: 'TASK608',
+    name: 'self training of material configuration ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-07T10:39:59.097Z,
+    comment: null
+  },
+  {
+    id: 9609,
+    formattedTaskId: 'TASK609',
+    name: 'align technician lko for the patana limelight ',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-07T10:39:59.100Z,
+    comment: 'align for saturday at patna location and complete the work'
+  },
+  {
+    id: 9610,
+    formattedTaskId: 'TASK610',
+    name: 'self training of CCTV full installation component ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-07T10:39:59.100Z,
+    comment: null
+  },
+  {
+    id: 9680,
+    formattedTaskId: 'TASK680',
+    name: 'HSR banglore CCTV full installation WCC handover ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-08T11:05:03.537Z,
+    comment: null
+  },
+  {
+    id: 9681,
+    formattedTaskId: 'TASK681',
+    name: 'Self training of AMC visit ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-08T11:05:03.540Z,
+    comment: null
+  },
+  {
+    id: 9682,
+    formattedTaskId: 'TASK682',
+    name: 'Patna limelight material configuration  ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-08T11:05:03.540Z,
+    comment: null
+  },
+  {
+    id: 9683,
+    formattedTaskId: 'TASK683',
+    name: 'align technician at pending place ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-08T11:05:03.543Z,
+    comment: null
+  },
+  {
+    id: 9684,
+    formattedTaskId: 'TASK684',
+    name: 'self training of panel AMC visit',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-08T11:05:03.547Z,
+    comment: null
+  },
+  {
+    id: 9723,
+    formattedTaskId: 'TASK723',
+    name: 'Align technician for AMC visit at kerla location ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-09T11:23:52.233Z,
+    comment: null
+  },
+  {
+    id: 9724,
+    formattedTaskId: 'TASK724',
+    name: 'Self training for AMC visit ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-09T11:23:52.243Z,
+    comment: null
+  },
+  {
+    id: 9725,
+    formattedTaskId: 'TASK725',
+    name: 'Limelight HSR bangluru handover and WCC ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-09T11:23:52.247Z,
+    comment: null
+  },
+  {
+    id: 9726,
+    formattedTaskId: 'TASK726',
+    name: 'Training with team of AMC visit ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-09T11:23:52.247Z,
+    comment: null
+  },
+  {
+    id: 9727,
+    formattedTaskId: 'TASK727',
+    name: 'Patna limelight cctv technician align ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-09T11:23:52.250Z,
+    comment: null
+  },
+  {
+    id: 9783,
+    formattedTaskId: 'TASK783',
+    name: 'FSCC Texecom IDS installation meeting today with team',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-10T10:54:13.090Z,
+    comment: null
+  },
+  {
+    id: 9784,
+    formattedTaskId: 'TASK784',
+    name: 'Align technician at PalakkadHub_PKD for AMC visit ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-10T10:54:13.103Z,
+    comment: null
+  },
+  {
+    id: 9785,
+    formattedTaskId: 'TASK785',
+    name: 'Align Technician at KanjikodeHub_PKD ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-10T10:54:13.110Z,
+    comment: null
+  },
+  {
+    id: 9786,
+    formattedTaskId: 'TASK786',
+    name: 'Self training of AMC visit with team ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-10T10:54:13.110Z,
+    comment: null
+  },
+  {
+    id: 9787,
+    formattedTaskId: 'TASK787',
+    name: 'Self training of rectification visit with team ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-10T10:54:13.113Z,
+    comment: null
+  },
+  {
+    id: 9876,
+    formattedTaskId: 'TASK876',
+    name: 'Complication of material limelight patna location ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-11T12:21:23.383Z,
+    comment: 'work started at 13 july and complete the 14 july and complete '
+  },
+  {
+    id: 9877,
+    formattedTaskId: 'TASK877',
+    name: 'training of CAT 6 cable and connecter ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-11T12:21:23.393Z,
+    comment: null
+  },
+  {
+    id: 9878,
+    formattedTaskId: 'TASK878',
+    name: 'Create BOQ pending PR/PO',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-11T12:21:23.403Z,
+    comment: null
+  },
+  {
+    id: 9879,
+    formattedTaskId: 'TASK879',
+    name: 'CCTV full installation material limelight patna location ',
+    status: 'Pending',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-11T12:21:23.413Z,
+    comment: '13 july to complete and done the work ASAP cctv installation \n'
+  },
+  {
+    id: 9880,
+    formattedTaskId: 'TASK880',
+    name: 'self training of NVR and CAT 6 cable ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-11T12:21:23.427Z,
+    comment: null
+  },
+  {
+    id: 9932,
+    formattedTaskId: 'TASK932',
+    name: 'Create BOQ at OllurHUB ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-12T13:01:44.693Z,
+    comment: 'this is the already done '
+  },
+  {
+    id: 9933,
+    formattedTaskId: 'TASK933',
+    name: 'Create BOQ at ThalasseryHub_THL ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-12T13:01:44.700Z,
+    comment: 'that PO/PR are already done.'
+  },
+  {
+    id: 9934,
+    formattedTaskId: 'TASK934',
+    name: 'Create BOQ at IrinjalakudaHub_IJK ',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-12T13:01:44.707Z,
+    comment: 'that is already done PO/PR'
+  },
+  {
+    id: 9935,
+    formattedTaskId: 'TASK935',
+    name: 'Patna limelight CCTV installation work',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-12T13:01:44.713Z,
+    comment: null
+  },
+  {
+    id: 9936,
+    formattedTaskId: 'TASK936',
+    name: 'Confirmation of material delivery at kerla location',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-12T13:01:44.720Z,
+    comment: null
+  },
+  {
+    id: 10966,
+    formattedTaskId: 'TASK966',
+    name: 'Create BOQ Hub - KuthuparambaHub MKD_IN-KL 3753',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-14T10:57:58.390Z,
+    comment: null
+  },
+  {
+    id: 10967,
+    formattedTaskId: 'TASK967',
+    name: 'Create BOQ Hub - AreecodeHub_IN-KL 3738',
+    status: 'Done',
+    userEmail: 'harshit@pragyavani.com',
+    createdBy: 'harshit@pragyavani.com',
+    createdAt: 2025-07-14T10:57:58.397Z,
+    comment: 'due to other work load so i will complete tomorrow ASAP'
+  },
+  ... 813 more items
+]
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"*/*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"c0dae-VBLLPuq2Y2+8GsN3VY8usUye1WI\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","user-email":"harshit@pragyavani.com","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /quotation/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"726866-9GRt9HezIe58J2GfcAL12cfUn20\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"harshit@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/quotation/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: POST /project/update from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"2584","content-type":"multipart/form-data; boundary=----WebKitFormBoundaryVCJ5XhJsFQxAAn1t","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","user-email":"deepak@pragyavani.com","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/update"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /employee/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /employee/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /project/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"c0dae-VBLLPuq2Y2+8GsN3VY8usUye1WI\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /project/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"c0dae-VBLLPuq2Y2+8GsN3VY8usUye1WI\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /payment/requests?email=kishann.cpj@gmail.com from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"8dce4-dLYAymKeY+Py+mbpEE97dAvUHBs\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/payment/requests?email=kishann.cpj@gmail.com"}
+Fetching payment requests for email: kishann.cpj@gmail.com
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+Payment requests fetched: 1440 records
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /payment/requests?email=kishann.cpj@gmail.com from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"8de54-r9LoX7x+mjQG5oT5OQzCFYpB01U\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/payment/requests?email=kishann.cpj@gmail.com"}
+Fetching payment requests for email: kishann.cpj@gmail.com
+Payment requests fetched: 1440 records
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"c0dae-VBLLPuq2Y2+8GsN3VY8usUye1WI\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /invoice/getall from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"892b7-C170uZhdJzv8QSLEaVEwId5eVKU\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/invoice/getall"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project_execution/get-all-projects from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"4474-hxcRxUeSJG1YmhjX+3t+LlSBzcM\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project_execution/get-all-projects"}
+Request received: /get-all-projects at 2026-03-23T09:18:13.141Z
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /accountpay/requesttopay from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"b73e1-jL9zmn3+36foHdwfoRVZS6f2zI0\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/accountpay/requesttopay"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /accountpay/requesttopay from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"b73e1-jL9zmn3+36foHdwfoRVZS6f2zI0\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/accountpay/requesttopay"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /notification/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"bd-83nw+KB4L3uzT/zh+vXArOCGFzQ\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/notification/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /employee/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /employee/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /notification/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"bd-83nw+KB4L3uzT/zh+vXArOCGFzQ\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/notification/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /employee/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /employeedata/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"1af42-RncHFSHk7i4oQXkCKAP8hzumThE\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employeedata/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /employee/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /employeedata/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"1af42-RncHFSHk7i4oQXkCKAP8hzumThE\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employeedata/getAll"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /Uploads/employeeData/1755947798517-WhatsApp%20Image%202025-07-02%20at%204.05.58%20PM.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-modified-since":"Sat, 23 Aug 2025 11:16:38 GMT","if-none-match":"W/\"17a58-198d6a51039\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"cross-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","sec-fetch-storage-access":"active","priority":"i","x-original-url":"/Uploads/employeeData/1755947798517-WhatsApp%20Image%202025-07-02%20at%204.05.58%20PM.jpeg"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /attendances/get from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"161423-yAIDWHJFM38tvMN4FFaxsU+VGOU\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/attendances/get"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: POST /api/task/get from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"33","content-type":"application/json","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","user-email":"kishann.cpj@gmail.com","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/api/task/get"}
+POST /task/get {
+  body: { email: 'kishann.cpj@gmail.com' },
+  headers: {
+    connection: 'keep-alive',
+    'content-length': '33',
+    'content-type': 'application/json',
+    accept: 'application/json, text/plain, */*',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9,hi;q=0.8',
+    authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NDIyMSwiZW1haWwiOiJraXNoYW5uLmNwakBnbWFpbC5jb20iLCJyb2xlIjoiZW1wbG95ZWUiLCJhY2Nlc3NBbGxvd2VkIjp7IkRhc2hib2FyZCI6WyJ2aWV3IiwiZWRpdCJdLCJQcm9qZWN0IjpbInZpZXciLCJlZGl0Il0sIlNlcnZpY2VWZW5kb3IiOlsidmlldyIsImVkaXQiXSwiUGF5bWVudFJlcXVlc3QiOlsidmlldyJdLCJNYXRlcmlhbFZlbmRvciI6WyJ2aWV3IiwiZWRpdCJdLCJWZW5kb3IiOlsidmlldyJdLCJDdXN0b21lclBvcnRhbCI6WyJ2aWV3Il0sIkhSIjpbInZpZXciLCJlZGl0Il0sIlNhbGVzIjpbInZpZXciXSwiU2l0ZUVuZ2luZWVyIjpbInZpZXciXSwiUHVyY2hhc2UiOlsidmlldyIsImVkaXQiLCJkZWxldGUiXSwiVXNlciI6WyJlZGl0IiwidmlldyIsImRlbGV0ZSJdLCJBY2NvdW50IjpbInZpZXciLCJkZWxldGUiLCJlZGl0Il0sIlF1b3RhdGlvbiI6WyJ2aWV3IiwiZGVsZXRlIiwiZWRpdCJdLCJDdXN0b21lcnMiOlsidmlldyIsImVkaXQiXSwiU2V0dGluZyI6WyJ2aWV3Il0sIlBlcmZvcm1hbmNlUmV2aWV3IjpbInZpZXciXSwiaW52b2ljZSI6WyJ2aWV3Il0sIlN0b2NrIjpbInZpZXciLCJlZGl0Il0sIldjYyI6WyJ2aWV3Il0sIkNoYWxsYW4iOlsidmlldyJdLCJJbnZvaWNlIjpbInZpZXciLCJlZGl0IiwiZGVsZXRlIl19LCJpYXQiOjE3NzQyNTc0MzYsImV4cCI6MTc3NDM0MzgzNn0.a4RpBed_7t1_tOruxQDDJcp2Qbw58rzRVUQIIZhPu0s',
+    host: 'backapi.pragyacode.com',
+    referer: 'http://localhost:5174/',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36',
+    'sec-ch-ua-platform': '"Windows"',
+    'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Google Chrome";v="146"',
+    'sec-ch-ua-mobile': '?0',
+    'user-email': 'kishann.cpj@gmail.com',
+    origin: 'http://localhost:5174',
+    'sec-fetch-site': 'cross-site',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    priority: 'u=1, i',
+    'x-original-url': '/api/task/get'
+  }
+}
+Database connected
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /invoice/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"892b7-C170uZhdJzv8QSLEaVEwId5eVKU\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/invoice/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /employee/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"kishann.cpj@gmail.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: POST /api/task/get from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"33","content-type":"application/json","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","user-email":"kishann.cpj@gmail.com","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/api/task/get"}
+POST /task/get {
+  body: { email: 'kishann.cpj@gmail.com' },
+  headers: {
+    connection: 'keep-alive',
+    'content-length': '33',
+    'content-type': 'application/json',
+    accept: 'application/json, text/plain, */*',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9,hi;q=0.8',
+    authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NDIyMSwiZW1haWwiOiJraXNoYW5uLmNwakBnbWFpbC5jb20iLCJyb2xlIjoiZW1wbG95ZWUiLCJhY2Nlc3NBbGxvd2VkIjp7IkRhc2hib2FyZCI6WyJ2aWV3IiwiZWRpdCJdLCJQcm9qZWN0IjpbInZpZXciLCJlZGl0Il0sIlNlcnZpY2VWZW5kb3IiOlsidmlldyIsImVkaXQiXSwiUGF5bWVudFJlcXVlc3QiOlsidmlldyJdLCJNYXRlcmlhbFZlbmRvciI6WyJ2aWV3IiwiZWRpdCJdLCJWZW5kb3IiOlsidmlldyJdLCJDdXN0b21lclBvcnRhbCI6WyJ2aWV3Il0sIkhSIjpbInZpZXciLCJlZGl0Il0sIlNhbGVzIjpbInZpZXciXSwiU2l0ZUVuZ2luZWVyIjpbInZpZXciXSwiUHVyY2hhc2UiOlsidmlldyIsImVkaXQiLCJkZWxldGUiXSwiVXNlciI6WyJlZGl0IiwidmlldyIsImRlbGV0ZSJdLCJBY2NvdW50IjpbInZpZXciLCJkZWxldGUiLCJlZGl0Il0sIlF1b3RhdGlvbiI6WyJ2aWV3IiwiZGVsZXRlIiwiZWRpdCJdLCJDdXN0b21lcnMiOlsidmlldyIsImVkaXQiXSwiU2V0dGluZyI6WyJ2aWV3Il0sIlBlcmZvcm1hbmNlUmV2aWV3IjpbInZpZXciXSwiaW52b2ljZSI6WyJ2aWV3Il0sIlN0b2NrIjpbInZpZXciLCJlZGl0Il0sIldjYyI6WyJ2aWV3Il0sIkNoYWxsYW4iOlsidmlldyJdLCJJbnZvaWNlIjpbInZpZXciLCJlZGl0IiwiZGVsZXRlIl19LCJpYXQiOjE3NzQyNTc0MzYsImV4cCI6MTc3NDM0MzgzNn0.a4RpBed_7t1_tOruxQDDJcp2Qbw58rzRVUQIIZhPu0s',
+    host: 'backapi.pragyacode.com',
+    referer: 'http://localhost:5174/',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36',
+    'sec-ch-ua-platform': '"Windows"',
+    'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Google Chrome";v="146"',
+    'sec-ch-ua-mobile': '?0',
+    'user-email': 'kishann.cpj@gmail.com',
+    origin: 'http://localhost:5174',
+    'sec-fetch-site': 'cross-site',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    priority: 'u=1, i',
+    'x-original-url': '/api/task/get'
+  }
+}
+Database connected
+Tasks retrieved [
+  {
+    id: 10945,
+    formattedTaskId: 'TASK945',
+    name: 'Salon login by id backend',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-14T10:29:28.857Z,
+    comment: null
+  },
+  {
+    id: 10946,
+    formattedTaskId: 'TASK946',
+    name: 'Implementation in frontend',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-14T10:29:28.860Z,
+    comment: null
+  },
+  {
+    id: 10947,
+    formattedTaskId: 'TASK947',
+    name: 'Edit,delete backend create',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-14T10:29:28.863Z,
+    comment: null
+  },
+  {
+    id: 10948,
+    formattedTaskId: 'TASK948',
+    name: 'frontend integration',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-14T10:29:28.867Z,
+    comment: null
+  },
+  {
+    id: 10949,
+    formattedTaskId: 'TASK949',
+    name: 'App for the customer',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-14T10:29:28.867Z,
+    comment: null
+  },
+  {
+    id: 10992,
+    formattedTaskId: 'TASK992',
+    name: 'Check All validation on Backend',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T10:23:57.417Z,
+    comment: null
+  },
+  {
+    id: 10993,
+    formattedTaskId: 'TASK993',
+    name: 'Integrate Validation in frontend',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T10:23:57.427Z,
+    comment: null
+  },
+  {
+    id: 10994,
+    formattedTaskId: 'TASK994',
+    name: 'Salon Backend id generation of each register',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T10:23:57.433Z,
+    comment: null
+  },
+  {
+    id: 10995,
+    formattedTaskId: 'TASK995',
+    name: 'Salon frontend id integration of each login users',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T10:23:57.440Z,
+    comment: null
+  },
+  {
+    id: 10996,
+    formattedTaskId: 'TASK996',
+    name: 'Testing all backend of salon',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T10:23:57.443Z,
+    comment: null
+  },
+  {
+    id: 11032,
+    formattedTaskId: 'TASK032',
+    name: 'test checkin check out',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T18:52:00.160Z,
+    comment: null
+  },
+  {
+    id: 11033,
+    formattedTaskId: 'TASK033',
+    name: 'test checkin check out',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T18:52:00.167Z,
+    comment: null
+  },
+  {
+    id: 11034,
+    formattedTaskId: 'TASK034',
+    name: 'test checkin check out',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T18:52:00.167Z,
+    comment: null
+  },
+  {
+    id: 11035,
+    formattedTaskId: 'TASK035',
+    name: 'test checkin check out',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T18:52:00.170Z,
+    comment: null
+  },
+  {
+    id: 11036,
+    formattedTaskId: 'TASK036',
+    name: 'test checkin check out',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T18:52:00.170Z,
+    comment: null
+  },
+  {
+    id: 12060,
+    formattedTaskId: 'TASK060',
+    name: 'terms and condition in purchase for edit at 2pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-16T10:41:31.450Z,
+    comment: null
+  },
+  {
+    id: 12061,
+    formattedTaskId: 'TASK061',
+    name: 'export in stock and search ',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-16T10:41:31.467Z,
+    comment: null
+  },
+  {
+    id: 12062,
+    formattedTaskId: 'TASK062',
+    name: 'invoice no only select pid',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-16T10:41:31.473Z,
+    comment: null
+  },
+  {
+    id: 12063,
+    formattedTaskId: 'TASK063',
+    name: 'salon get data by id at 12:00 am',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-16T10:41:31.477Z,
+    comment: null
+  },
+  {
+    id: 12064,
+    formattedTaskId: 'TASK064',
+    name: 'salon booking appoinment at 1 pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-16T10:41:31.480Z,
+    comment: null
+  },
+  {
+    id: 12117,
+    formattedTaskId: 'TASK117',
+    name: 'salon profile backend by id and frontend integration at 11:30',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-17T10:33:25.310Z,
+    comment: null
+  },
+  {
+    id: 12118,
+    formattedTaskId: 'TASK118',
+    name: 'customer booking backend and frontend at 2:00pm with testing',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-17T10:33:25.313Z,
+    comment: null
+  },
+  {
+    id: 12119,
+    formattedTaskId: 'TASK119',
+    name: 'Salon member all data for profile and invoice showing for invoice showing 3:30',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-17T10:33:25.320Z,
+    comment: null
+  },
+  {
+    id: 12120,
+    formattedTaskId: 'TASK120',
+    name: 'Integration in Invoice',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-17T10:33:25.323Z,
+    comment: null
+  },
+  {
+    id: 12121,
+    formattedTaskId: 'TASK121',
+    name: 'Testing all',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-17T10:33:25.327Z,
+    comment: null
+  },
+  {
+    id: 13109,
+    formattedTaskId: 'TASK109',
+    name: 'Salon Customer login and register backend creating at 12:00',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-18T10:32:36.417Z,
+    comment: null
+  },
+  {
+    id: 13110,
+    formattedTaskId: 'TASK110',
+    name: 'Salon Customer login and register backend  testing at 12:30pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-18T10:32:36.427Z,
+    comment: null
+  },
+  {
+    id: 13111,
+    formattedTaskId: 'TASK111',
+    name: 'salon appointment backend creating at 2:00pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-18T10:32:36.433Z,
+    comment: null
+  },
+  {
+    id: 13112,
+    formattedTaskId: 'TASK112',
+    name: 'Testing all backend at 3pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-18T10:32:36.440Z,
+    comment: null
+  },
+  {
+    id: 13113,
+    formattedTaskId: 'TASK113',
+    name: 'Admin panel hierarchy payment request approval problem solving',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-18T10:32:36.443Z,
+    comment: null
+  },
+  {
+    id: 13114,
+    formattedTaskId: 'TASK114',
+    name: 'Also if accountant payment done then auto payment request status change',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-18T10:32:36.450Z,
+    comment: null
+  },
+  {
+    id: 13180,
+    formattedTaskId: 'TASK180',
+    name: 'salon booking backend integration',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-19T11:03:43.877Z,
+    comment: null
+  },
+  {
+    id: 13181,
+    formattedTaskId: 'TASK181',
+    name: 'salon testing all backend',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-19T11:03:43.880Z,
+    comment: null
+  },
+  {
+    id: 13182,
+    formattedTaskId: 'TASK182',
+    name: 'salon booking both admin and customers integration',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-19T11:03:43.883Z,
+    comment: null
+  },
+  {
+    id: 13183,
+    formattedTaskId: 'TASK183',
+    name: 'Admin Panel loading button adding in all modules',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-19T11:03:43.887Z,
+    comment: null
+  },
+  {
+    id: 13184,
+    formattedTaskId: 'TASK184',
+    name: 'Admin Panel outwards solving',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-19T11:03:43.890Z,
+    comment: null
+  },
+  {
+    id: 14220,
+    formattedTaskId: 'TASK220',
+    name: 'salon app.js fix at 11:00 ',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-22T10:19:51.510Z,
+    comment: null
+  },
+  {
+    id: 14221,
+    formattedTaskId: 'TASK221',
+    name: 'Deployment on server both frontend and backend at : 1:00 pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-22T10:19:51.523Z,
+    comment: null
+  },
+  {
+    id: 14222,
+    formattedTaskId: 'TASK222',
+    name: 'Testing all at 2 pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-22T10:19:51.530Z,
+    comment: null
+  },
+  {
+    id: 14223,
+    formattedTaskId: 'TASK223',
+    name: 'Integration live api 3pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-22T10:19:51.537Z,
+    comment: null
+  },
+  {
+    id: 14224,
+    formattedTaskId: 'TASK224',
+    name: 'Admin fix problem like email notification ',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-22T10:19:51.543Z,
+    comment: null
+  },
+  {
+    id: 14277,
+    formattedTaskId: 'TASK277',
+    name: 'Appointment actual data edit and delete',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-23T10:34:58.297Z,
+    comment: null
+  },
+  {
+    id: 14278,
+    formattedTaskId: 'TASK278',
+    name: 'appointment apk data also store in db like fullName, mobileNumber, email, gender, address',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-23T10:34:58.317Z,
+    comment: null
+  },
+  {
+    id: 14279,
+    formattedTaskId: 'TASK279',
+    name: 'Showing cancel appointment in app',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-23T10:34:58.323Z,
+    comment: null
+  },
+  {
+    id: 14280,
+    formattedTaskId: 'TASK280',
+    name: 'salon management dashboard customer data adding fixing ',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-23T10:34:58.330Z,
+    comment: null
+  },
+  {
+    id: 14281,
+    formattedTaskId: 'TASK281',
+    name: 'Appointment showing all data on management app and webapp',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-23T10:34:58.337Z,
+    comment: null
+  },
+  {
+    id: 14367,
+    formattedTaskId: 'TASK367',
+    name: 'Admin Panel item name auto select from backend in inwards at 11:20 am',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-24T10:51:24.640Z,
+    comment: null
+  },
+  {
+    id: 14368,
+    formattedTaskId: 'TASK368',
+    name: 'salon dashboard add edit delete and details in action table in appointment modules at 12:30 am',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-24T10:51:24.650Z,
+    comment: null
+  },
+  {
+    id: 14369,
+    formattedTaskId: 'TASK369',
+    name: 'salon dashboard in customer modules add in action table edit, delete and details adding at 1:20',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-24T10:51:24.653Z,
+    comment: null
+  },
+  {
+    id: 14370,
+    formattedTaskId: 'TASK370',
+    name: 'salon dashboard in staff modules add in action table edit, delete and details adding at 1:50',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-24T10:51:24.653Z,
+    comment: null
+  },
+  {
+    id: 14371,
+    formattedTaskId: 'TASK371',
+    name: 'salon dashboard in service & package modules add in action table edit, delete and details adding at 3pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-24T10:51:24.657Z,
+    comment: null
+  },
+  {
+    id: 14372,
+    formattedTaskId: 'TASK372',
+    name: 'Inventory modules edit delete and add option at 5:30',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-24T10:51:24.660Z,
+    comment: null
+  },
+  {
+    id: 14373,
+    formattedTaskId: 'TASK373',
+    name: 'salon setting multiple items and services select option',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-24T10:51:24.663Z,
+    comment: null
+  },
+  {
+    id: 14426,
+    formattedTaskId: 'TASK426',
+    name: 'admin panel get data in inwards like images against item name',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-25T10:58:35.203Z,
+    comment: null
+  },
+  {
+    id: 14427,
+    formattedTaskId: 'TASK427',
+    name: 'add id in appointment in dashboard',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-25T10:58:35.213Z,
+    comment: null
+  },
+  {
+    id: 14428,
+    formattedTaskId: 'TASK428',
+    name: 'salon admin dashboard payment integration',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-25T10:58:35.220Z,
+    comment: null
+  },
+  {
+    id: 14429,
+    formattedTaskId: 'TASK429',
+    name: 'Payment Integration in Dashboard',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-25T10:58:35.227Z,
+    comment: null
+  },
+  {
+    id: 14430,
+    formattedTaskId: 'TASK430',
+    name: 'Deployment App on Google Console',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-25T10:58:35.230Z,
+    comment: null
+  },
+  {
+    id: 14467,
+    formattedTaskId: 'TASK467',
+    name: 'Admin dashboard project module createdby not change if edit ',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-26T10:33:17.523Z,
+    comment: null
+  },
+  {
+    id: 14468,
+    formattedTaskId: 'TASK468',
+    name: 'Project View access only view access to all',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-26T10:33:17.533Z,
+    comment: null
+  },
+  {
+    id: 14469,
+    formattedTaskId: 'TASK469',
+    name: 'User Modules active/inactive with hierarchy if user inactive then not show in hierarchy but save in database',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-26T10:33:17.540Z,
+    comment: null
+  },
+  {
+    id: 14470,
+    formattedTaskId: 'TASK470',
+    name: 'Add product images during inwards and outwards',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-26T10:33:17.543Z,
+    comment: null
+  },
+  {
+    id: 14471,
+    formattedTaskId: 'TASK471',
+    name: 'Deployment  App salon appointment playstore',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-26T10:33:17.547Z,
+    comment: null
+  },
+  {
+    id: 14472,
+    formattedTaskId: 'TASK472',
+    name: 'Deployment App dashboard on playstore',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-26T10:33:17.553Z,
+    comment: null
+  },
+  {
+    id: 14527,
+    formattedTaskId: 'TASK527',
+    name: 'Deployment app at 11 am',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-28T10:28:57.890Z,
+    comment: null
+  },
+  {
+    id: 14528,
+    formattedTaskId: 'TASK528',
+    name: 'Auth checking all modules',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-28T10:28:57.890Z,
+    comment: null
+  },
+  {
+    id: 14529,
+    formattedTaskId: 'TASK529',
+    name: 'Billing adding in app',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-28T10:28:57.893Z,
+    comment: null
+  },
+  {
+    id: 14530,
+    formattedTaskId: 'TASK530',
+    name: 'Invoice pdf creating',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-28T10:28:57.897Z,
+    comment: null
+  },
+  {
+    id: 14531,
+    formattedTaskId: 'TASK531',
+    name: 'Checkin and checkout problem solving',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-28T10:28:57.900Z,
+    comment: null
+  },
+  {
+    id: 14653,
+    formattedTaskId: 'TASK653',
+    name: 'Stock Inward item code Duplicacy accept some times remove at 11am',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T10:30:47.167Z,
+    comment: null
+  },
+  {
+    id: 14654,
+    formattedTaskId: 'TASK654',
+    name: 'Checkin Checkout problem solving at 11:30 am',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T10:30:47.177Z,
+    comment: null
+  },
+  {
+    id: 14655,
+    formattedTaskId: 'TASK655',
+    name: 'Users Active Inactive adding backend and frontend',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T10:30:47.180Z,
+    comment: null
+  },
+  {
+    id: 14656,
+    formattedTaskId: 'TASK656',
+    name: 'Payment Request auto payment done if Account payment done',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T10:30:47.207Z,
+    comment: null
+  },
+  {
+    id: 14657,
+    formattedTaskId: 'TASK657',
+    name: 'Project createdby should not be change if some one editing that project',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T10:30:47.217Z,
+    comment: null
+  },
+  {
+    id: 14684,
+    formattedTaskId: 'TASK684',
+    name: 'test checkout',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:40:12.700Z,
+    comment: null
+  },
+  {
+    id: 14685,
+    formattedTaskId: 'TASK685',
+    name: 'test checkout',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:40:12.700Z,
+    comment: null
+  },
+  {
+    id: 14686,
+    formattedTaskId: 'TASK686',
+    name: 'test checkout',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:40:12.703Z,
+    comment: null
+  },
+  {
+    id: 14687,
+    formattedTaskId: 'TASK687',
+    name: 'test checkout',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:40:12.703Z,
+    comment: null
+  },
+  {
+    id: 14688,
+    formattedTaskId: 'TASK688',
+    name: 'test checkout',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:40:12.707Z,
+    comment: null
+  },
+  {
+    id: 14689,
+    formattedTaskId: 'TASK689',
+    name: 'test checkout 1',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:47:07.770Z,
+    comment: null
+  },
+  {
+    id: 14690,
+    formattedTaskId: 'TASK690',
+    name: 'test checkout 1',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:47:07.773Z,
+    comment: null
+  },
+  {
+    id: 14691,
+    formattedTaskId: 'TASK691',
+    name: 'test checkout 1 ',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:47:07.777Z,
+    comment: null
+  },
+  {
+    id: 14692,
+    formattedTaskId: 'TASK692',
+    name: 'test checkout 1',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:47:07.777Z,
+    comment: null
+  },
+  {
+    id: 14693,
+    formattedTaskId: 'TASK693',
+    name: 'test checkout 1',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:47:07.777Z,
+    comment: null
+  },
+  {
+    id: 15691,
+    formattedTaskId: 'TASK691',
+    name: 'Auto Review send to all every Saturday ',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T10:46:24.270Z,
+    comment: null
+  },
+  {
+    id: 15692,
+    formattedTaskId: 'TASK692',
+    name: 'Daily reminding if any absent',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T10:46:24.283Z,
+    comment: null
+  },
+  {
+    id: 15693,
+    formattedTaskId: 'TASK693',
+    name: 'showing all branches on app',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T10:46:24.290Z,
+    comment: null
+  },
+  {
+    id: 15694,
+    formattedTaskId: 'TASK694',
+    name: 'Fixing all bugs in App',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T10:46:24.293Z,
+    comment: null
+  },
+  {
+    id: 15695,
+    formattedTaskId: 'TASK695',
+    name: 'Adding export option in all modules',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T10:46:24.300Z,
+    comment: null
+  },
+  {
+    id: 15711,
+    formattedTaskId: 'TASK711',
+    name: 'test api',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:30:32.363Z,
+    comment: null
+  },
+  {
+    id: 15712,
+    formattedTaskId: 'TASK712',
+    name: 'test api',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:30:32.367Z,
+    comment: null
+  },
+  {
+    id: 15713,
+    formattedTaskId: 'TASK713',
+    name: 'test api',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:30:32.370Z,
+    comment: null
+  },
+  {
+    id: 15714,
+    formattedTaskId: 'TASK714',
+    name: 'test api',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:30:32.370Z,
+    comment: null
+  },
+  {
+    id: 15715,
+    formattedTaskId: 'TASK715',
+    name: 'test api',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:30:32.373Z,
+    comment: null
+  },
+  {
+    id: 15716,
+    formattedTaskId: 'TASK716',
+    name: 'test',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:55:23.027Z,
+    comment: null
+  },
+  {
+    id: 15717,
+    formattedTaskId: 'TASK717',
+    name: 'test',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:55:23.030Z,
+    comment: null
+  },
+  {
+    id: 15718,
+    formattedTaskId: 'TASK718',
+    name: 'test',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:55:23.030Z,
+    comment: null
+  },
+  {
+    id: 15719,
+    formattedTaskId: 'TASK719',
+    name: 'test',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:55:23.033Z,
+    comment: null
+  },
+  {
+    id: 15720,
+    formattedTaskId: 'TASK720',
+    name: 'test',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:55:23.040Z,
+    comment: null
+  },
+  {
+    id: 16723,
+    formattedTaskId: 'TASK723',
+    name: 'Loading add each modules until save ',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-08-01T10:26:33.150Z,
+    comment: null
+  },
+  ... 948 more items
+]
+Tasks retrieved [
+  {
+    id: 10945,
+    formattedTaskId: 'TASK945',
+    name: 'Salon login by id backend',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-14T10:29:28.857Z,
+    comment: null
+  },
+  {
+    id: 10946,
+    formattedTaskId: 'TASK946',
+    name: 'Implementation in frontend',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-14T10:29:28.860Z,
+    comment: null
+  },
+  {
+    id: 10947,
+    formattedTaskId: 'TASK947',
+    name: 'Edit,delete backend create',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-14T10:29:28.863Z,
+    comment: null
+  },
+  {
+    id: 10948,
+    formattedTaskId: 'TASK948',
+    name: 'frontend integration',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-14T10:29:28.867Z,
+    comment: null
+  },
+  {
+    id: 10949,
+    formattedTaskId: 'TASK949',
+    name: 'App for the customer',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-14T10:29:28.867Z,
+    comment: null
+  },
+  {
+    id: 10992,
+    formattedTaskId: 'TASK992',
+    name: 'Check All validation on Backend',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T10:23:57.417Z,
+    comment: null
+  },
+  {
+    id: 10993,
+    formattedTaskId: 'TASK993',
+    name: 'Integrate Validation in frontend',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T10:23:57.427Z,
+    comment: null
+  },
+  {
+    id: 10994,
+    formattedTaskId: 'TASK994',
+    name: 'Salon Backend id generation of each register',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T10:23:57.433Z,
+    comment: null
+  },
+  {
+    id: 10995,
+    formattedTaskId: 'TASK995',
+    name: 'Salon frontend id integration of each login users',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T10:23:57.440Z,
+    comment: null
+  },
+  {
+    id: 10996,
+    formattedTaskId: 'TASK996',
+    name: 'Testing all backend of salon',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T10:23:57.443Z,
+    comment: null
+  },
+  {
+    id: 11032,
+    formattedTaskId: 'TASK032',
+    name: 'test checkin check out',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T18:52:00.160Z,
+    comment: null
+  },
+  {
+    id: 11033,
+    formattedTaskId: 'TASK033',
+    name: 'test checkin check out',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T18:52:00.167Z,
+    comment: null
+  },
+  {
+    id: 11034,
+    formattedTaskId: 'TASK034',
+    name: 'test checkin check out',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T18:52:00.167Z,
+    comment: null
+  },
+  {
+    id: 11035,
+    formattedTaskId: 'TASK035',
+    name: 'test checkin check out',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T18:52:00.170Z,
+    comment: null
+  },
+  {
+    id: 11036,
+    formattedTaskId: 'TASK036',
+    name: 'test checkin check out',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-15T18:52:00.170Z,
+    comment: null
+  },
+  {
+    id: 12060,
+    formattedTaskId: 'TASK060',
+    name: 'terms and condition in purchase for edit at 2pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-16T10:41:31.450Z,
+    comment: null
+  },
+  {
+    id: 12061,
+    formattedTaskId: 'TASK061',
+    name: 'export in stock and search ',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-16T10:41:31.467Z,
+    comment: null
+  },
+  {
+    id: 12062,
+    formattedTaskId: 'TASK062',
+    name: 'invoice no only select pid',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-16T10:41:31.473Z,
+    comment: null
+  },
+  {
+    id: 12063,
+    formattedTaskId: 'TASK063',
+    name: 'salon get data by id at 12:00 am',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-16T10:41:31.477Z,
+    comment: null
+  },
+  {
+    id: 12064,
+    formattedTaskId: 'TASK064',
+    name: 'salon booking appoinment at 1 pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-16T10:41:31.480Z,
+    comment: null
+  },
+  {
+    id: 12117,
+    formattedTaskId: 'TASK117',
+    name: 'salon profile backend by id and frontend integration at 11:30',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-17T10:33:25.310Z,
+    comment: null
+  },
+  {
+    id: 12118,
+    formattedTaskId: 'TASK118',
+    name: 'customer booking backend and frontend at 2:00pm with testing',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-17T10:33:25.313Z,
+    comment: null
+  },
+  {
+    id: 12119,
+    formattedTaskId: 'TASK119',
+    name: 'Salon member all data for profile and invoice showing for invoice showing 3:30',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-17T10:33:25.320Z,
+    comment: null
+  },
+  {
+    id: 12120,
+    formattedTaskId: 'TASK120',
+    name: 'Integration in Invoice',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-17T10:33:25.323Z,
+    comment: null
+  },
+  {
+    id: 12121,
+    formattedTaskId: 'TASK121',
+    name: 'Testing all',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-17T10:33:25.327Z,
+    comment: null
+  },
+  {
+    id: 13109,
+    formattedTaskId: 'TASK109',
+    name: 'Salon Customer login and register backend creating at 12:00',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-18T10:32:36.417Z,
+    comment: null
+  },
+  {
+    id: 13110,
+    formattedTaskId: 'TASK110',
+    name: 'Salon Customer login and register backend  testing at 12:30pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-18T10:32:36.427Z,
+    comment: null
+  },
+  {
+    id: 13111,
+    formattedTaskId: 'TASK111',
+    name: 'salon appointment backend creating at 2:00pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-18T10:32:36.433Z,
+    comment: null
+  },
+  {
+    id: 13112,
+    formattedTaskId: 'TASK112',
+    name: 'Testing all backend at 3pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-18T10:32:36.440Z,
+    comment: null
+  },
+  {
+    id: 13113,
+    formattedTaskId: 'TASK113',
+    name: 'Admin panel hierarchy payment request approval problem solving',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-18T10:32:36.443Z,
+    comment: null
+  },
+  {
+    id: 13114,
+    formattedTaskId: 'TASK114',
+    name: 'Also if accountant payment done then auto payment request status change',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-18T10:32:36.450Z,
+    comment: null
+  },
+  {
+    id: 13180,
+    formattedTaskId: 'TASK180',
+    name: 'salon booking backend integration',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-19T11:03:43.877Z,
+    comment: null
+  },
+  {
+    id: 13181,
+    formattedTaskId: 'TASK181',
+    name: 'salon testing all backend',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-19T11:03:43.880Z,
+    comment: null
+  },
+  {
+    id: 13182,
+    formattedTaskId: 'TASK182',
+    name: 'salon booking both admin and customers integration',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-19T11:03:43.883Z,
+    comment: null
+  },
+  {
+    id: 13183,
+    formattedTaskId: 'TASK183',
+    name: 'Admin Panel loading button adding in all modules',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-19T11:03:43.887Z,
+    comment: null
+  },
+  {
+    id: 13184,
+    formattedTaskId: 'TASK184',
+    name: 'Admin Panel outwards solving',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-19T11:03:43.890Z,
+    comment: null
+  },
+  {
+    id: 14220,
+    formattedTaskId: 'TASK220',
+    name: 'salon app.js fix at 11:00 ',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-22T10:19:51.510Z,
+    comment: null
+  },
+  {
+    id: 14221,
+    formattedTaskId: 'TASK221',
+    name: 'Deployment on server both frontend and backend at : 1:00 pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-22T10:19:51.523Z,
+    comment: null
+  },
+  {
+    id: 14222,
+    formattedTaskId: 'TASK222',
+    name: 'Testing all at 2 pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-22T10:19:51.530Z,
+    comment: null
+  },
+  {
+    id: 14223,
+    formattedTaskId: 'TASK223',
+    name: 'Integration live api 3pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-22T10:19:51.537Z,
+    comment: null
+  },
+  {
+    id: 14224,
+    formattedTaskId: 'TASK224',
+    name: 'Admin fix problem like email notification ',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-22T10:19:51.543Z,
+    comment: null
+  },
+  {
+    id: 14277,
+    formattedTaskId: 'TASK277',
+    name: 'Appointment actual data edit and delete',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-23T10:34:58.297Z,
+    comment: null
+  },
+  {
+    id: 14278,
+    formattedTaskId: 'TASK278',
+    name: 'appointment apk data also store in db like fullName, mobileNumber, email, gender, address',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-23T10:34:58.317Z,
+    comment: null
+  },
+  {
+    id: 14279,
+    formattedTaskId: 'TASK279',
+    name: 'Showing cancel appointment in app',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-23T10:34:58.323Z,
+    comment: null
+  },
+  {
+    id: 14280,
+    formattedTaskId: 'TASK280',
+    name: 'salon management dashboard customer data adding fixing ',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-23T10:34:58.330Z,
+    comment: null
+  },
+  {
+    id: 14281,
+    formattedTaskId: 'TASK281',
+    name: 'Appointment showing all data on management app and webapp',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-23T10:34:58.337Z,
+    comment: null
+  },
+  {
+    id: 14367,
+    formattedTaskId: 'TASK367',
+    name: 'Admin Panel item name auto select from backend in inwards at 11:20 am',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-24T10:51:24.640Z,
+    comment: null
+  },
+  {
+    id: 14368,
+    formattedTaskId: 'TASK368',
+    name: 'salon dashboard add edit delete and details in action table in appointment modules at 12:30 am',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-24T10:51:24.650Z,
+    comment: null
+  },
+  {
+    id: 14369,
+    formattedTaskId: 'TASK369',
+    name: 'salon dashboard in customer modules add in action table edit, delete and details adding at 1:20',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-24T10:51:24.653Z,
+    comment: null
+  },
+  {
+    id: 14370,
+    formattedTaskId: 'TASK370',
+    name: 'salon dashboard in staff modules add in action table edit, delete and details adding at 1:50',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-24T10:51:24.653Z,
+    comment: null
+  },
+  {
+    id: 14371,
+    formattedTaskId: 'TASK371',
+    name: 'salon dashboard in service & package modules add in action table edit, delete and details adding at 3pm',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-24T10:51:24.657Z,
+    comment: null
+  },
+  {
+    id: 14372,
+    formattedTaskId: 'TASK372',
+    name: 'Inventory modules edit delete and add option at 5:30',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-24T10:51:24.660Z,
+    comment: null
+  },
+  {
+    id: 14373,
+    formattedTaskId: 'TASK373',
+    name: 'salon setting multiple items and services select option',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-24T10:51:24.663Z,
+    comment: null
+  },
+  {
+    id: 14426,
+    formattedTaskId: 'TASK426',
+    name: 'admin panel get data in inwards like images against item name',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-25T10:58:35.203Z,
+    comment: null
+  },
+  {
+    id: 14427,
+    formattedTaskId: 'TASK427',
+    name: 'add id in appointment in dashboard',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-25T10:58:35.213Z,
+    comment: null
+  },
+  {
+    id: 14428,
+    formattedTaskId: 'TASK428',
+    name: 'salon admin dashboard payment integration',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-25T10:58:35.220Z,
+    comment: null
+  },
+  {
+    id: 14429,
+    formattedTaskId: 'TASK429',
+    name: 'Payment Integration in Dashboard',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-25T10:58:35.227Z,
+    comment: null
+  },
+  {
+    id: 14430,
+    formattedTaskId: 'TASK430',
+    name: 'Deployment App on Google Console',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-25T10:58:35.230Z,
+    comment: null
+  },
+  {
+    id: 14467,
+    formattedTaskId: 'TASK467',
+    name: 'Admin dashboard project module createdby not change if edit ',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-26T10:33:17.523Z,
+    comment: null
+  },
+  {
+    id: 14468,
+    formattedTaskId: 'TASK468',
+    name: 'Project View access only view access to all',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-26T10:33:17.533Z,
+    comment: null
+  },
+  {
+    id: 14469,
+    formattedTaskId: 'TASK469',
+    name: 'User Modules active/inactive with hierarchy if user inactive then not show in hierarchy but save in database',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-26T10:33:17.540Z,
+    comment: null
+  },
+  {
+    id: 14470,
+    formattedTaskId: 'TASK470',
+    name: 'Add product images during inwards and outwards',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-26T10:33:17.543Z,
+    comment: null
+  },
+  {
+    id: 14471,
+    formattedTaskId: 'TASK471',
+    name: 'Deployment  App salon appointment playstore',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-26T10:33:17.547Z,
+    comment: null
+  },
+  {
+    id: 14472,
+    formattedTaskId: 'TASK472',
+    name: 'Deployment App dashboard on playstore',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-26T10:33:17.553Z,
+    comment: null
+  },
+  {
+    id: 14527,
+    formattedTaskId: 'TASK527',
+    name: 'Deployment app at 11 am',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-28T10:28:57.890Z,
+    comment: null
+  },
+  {
+    id: 14528,
+    formattedTaskId: 'TASK528',
+    name: 'Auth checking all modules',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-28T10:28:57.890Z,
+    comment: null
+  },
+  {
+    id: 14529,
+    formattedTaskId: 'TASK529',
+    name: 'Billing adding in app',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-28T10:28:57.893Z,
+    comment: null
+  },
+  {
+    id: 14530,
+    formattedTaskId: 'TASK530',
+    name: 'Invoice pdf creating',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-28T10:28:57.897Z,
+    comment: null
+  },
+  {
+    id: 14531,
+    formattedTaskId: 'TASK531',
+    name: 'Checkin and checkout problem solving',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-28T10:28:57.900Z,
+    comment: null
+  },
+  {
+    id: 14653,
+    formattedTaskId: 'TASK653',
+    name: 'Stock Inward item code Duplicacy accept some times remove at 11am',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T10:30:47.167Z,
+    comment: null
+  },
+  {
+    id: 14654,
+    formattedTaskId: 'TASK654',
+    name: 'Checkin Checkout problem solving at 11:30 am',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T10:30:47.177Z,
+    comment: null
+  },
+  {
+    id: 14655,
+    formattedTaskId: 'TASK655',
+    name: 'Users Active Inactive adding backend and frontend',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T10:30:47.180Z,
+    comment: null
+  },
+  {
+    id: 14656,
+    formattedTaskId: 'TASK656',
+    name: 'Payment Request auto payment done if Account payment done',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T10:30:47.207Z,
+    comment: null
+  },
+  {
+    id: 14657,
+    formattedTaskId: 'TASK657',
+    name: 'Project createdby should not be change if some one editing that project',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T10:30:47.217Z,
+    comment: null
+  },
+  {
+    id: 14684,
+    formattedTaskId: 'TASK684',
+    name: 'test checkout',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:40:12.700Z,
+    comment: null
+  },
+  {
+    id: 14685,
+    formattedTaskId: 'TASK685',
+    name: 'test checkout',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:40:12.700Z,
+    comment: null
+  },
+  {
+    id: 14686,
+    formattedTaskId: 'TASK686',
+    name: 'test checkout',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:40:12.703Z,
+    comment: null
+  },
+  {
+    id: 14687,
+    formattedTaskId: 'TASK687',
+    name: 'test checkout',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:40:12.703Z,
+    comment: null
+  },
+  {
+    id: 14688,
+    formattedTaskId: 'TASK688',
+    name: 'test checkout',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:40:12.707Z,
+    comment: null
+  },
+  {
+    id: 14689,
+    formattedTaskId: 'TASK689',
+    name: 'test checkout 1',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:47:07.770Z,
+    comment: null
+  },
+  {
+    id: 14690,
+    formattedTaskId: 'TASK690',
+    name: 'test checkout 1',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:47:07.773Z,
+    comment: null
+  },
+  {
+    id: 14691,
+    formattedTaskId: 'TASK691',
+    name: 'test checkout 1 ',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:47:07.777Z,
+    comment: null
+  },
+  {
+    id: 14692,
+    formattedTaskId: 'TASK692',
+    name: 'test checkout 1',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:47:07.777Z,
+    comment: null
+  },
+  {
+    id: 14693,
+    formattedTaskId: 'TASK693',
+    name: 'test checkout 1',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-30T18:47:07.777Z,
+    comment: null
+  },
+  {
+    id: 15691,
+    formattedTaskId: 'TASK691',
+    name: 'Auto Review send to all every Saturday ',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T10:46:24.270Z,
+    comment: null
+  },
+  {
+    id: 15692,
+    formattedTaskId: 'TASK692',
+    name: 'Daily reminding if any absent',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T10:46:24.283Z,
+    comment: null
+  },
+  {
+    id: 15693,
+    formattedTaskId: 'TASK693',
+    name: 'showing all branches on app',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T10:46:24.290Z,
+    comment: null
+  },
+  {
+    id: 15694,
+    formattedTaskId: 'TASK694',
+    name: 'Fixing all bugs in App',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T10:46:24.293Z,
+    comment: null
+  },
+  {
+    id: 15695,
+    formattedTaskId: 'TASK695',
+    name: 'Adding export option in all modules',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T10:46:24.300Z,
+    comment: null
+  },
+  {
+    id: 15711,
+    formattedTaskId: 'TASK711',
+    name: 'test api',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:30:32.363Z,
+    comment: null
+  },
+  {
+    id: 15712,
+    formattedTaskId: 'TASK712',
+    name: 'test api',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:30:32.367Z,
+    comment: null
+  },
+  {
+    id: 15713,
+    formattedTaskId: 'TASK713',
+    name: 'test api',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:30:32.370Z,
+    comment: null
+  },
+  {
+    id: 15714,
+    formattedTaskId: 'TASK714',
+    name: 'test api',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:30:32.370Z,
+    comment: null
+  },
+  {
+    id: 15715,
+    formattedTaskId: 'TASK715',
+    name: 'test api',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:30:32.373Z,
+    comment: null
+  },
+  {
+    id: 15716,
+    formattedTaskId: 'TASK716',
+    name: 'test',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:55:23.027Z,
+    comment: null
+  },
+  {
+    id: 15717,
+    formattedTaskId: 'TASK717',
+    name: 'test',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:55:23.030Z,
+    comment: null
+  },
+  {
+    id: 15718,
+    formattedTaskId: 'TASK718',
+    name: 'test',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:55:23.030Z,
+    comment: null
+  },
+  {
+    id: 15719,
+    formattedTaskId: 'TASK719',
+    name: 'test',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:55:23.033Z,
+    comment: null
+  },
+  {
+    id: 15720,
+    formattedTaskId: 'TASK720',
+    name: 'test',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-07-31T16:55:23.040Z,
+    comment: null
+  },
+  {
+    id: 16723,
+    formattedTaskId: 'TASK723',
+    name: 'Loading add each modules until save ',
+    status: 'Done',
+    userEmail: 'kishann.cpj@gmail.com',
+    createdBy: 'kishann.cpj@gmail.com',
+    createdAt: 2025-08-01T10:26:33.150Z,
+    comment: null
+  },
+  ... 948 more items
+]

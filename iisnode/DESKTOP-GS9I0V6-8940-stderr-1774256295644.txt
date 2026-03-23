@@ -1,0 +1,768 @@
+(node:8940) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Error initializing reviews table: RequestError: Incorrect syntax near ';'.
+    at handleError (D:\Admin\backend\node_modules\mssql\lib\tedious\request.js:384:15)
+    at Connection.emit (node:events:524:28)
+    at Connection.emit (D:\Admin\backend\node_modules\tedious\lib\connection.js:970:18)
+    at RequestTokenHandler.onErrorMessage (D:\Admin\backend\node_modules\tedious\lib\token\handler.js:284:21)
+    at Readable.<anonymous> (D:\Admin\backend\node_modules\tedious\lib\token\token-stream-parser.js:19:33)
+    at Readable.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushObjectMode (node:internal/streams/readable:538:3)
+    at Readable.push (node:internal/streams/readable:393:5)
+    at nextAsync (node:internal/streams/from:194:22) {
+  code: 'EREQUEST',
+  originalError: Error: Incorrect syntax near ';'.
+      at handleError (D:\Admin\backend\node_modules\mssql\lib\tedious\request.js:382:19)
+      at Connection.emit (node:events:524:28)
+      at Connection.emit (D:\Admin\backend\node_modules\tedious\lib\connection.js:970:18)
+      at RequestTokenHandler.onErrorMessage (D:\Admin\backend\node_modules\tedious\lib\token\handler.js:284:21)
+      at Readable.<anonymous> (D:\Admin\backend\node_modules\tedious\lib\token\token-stream-parser.js:19:33)
+      at Readable.emit (node:events:524:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushObjectMode (node:internal/streams/readable:538:3)
+      at Readable.push (node:internal/streams/readable:393:5)
+      at nextAsync (node:internal/streams/from:194:22) {
+    info: ErrorMessageToken {
+      name: 'ERROR',
+      handlerName: 'onErrorMessage',
+      number: 102,
+      state: 1,
+      class: 15,
+      message: "Incorrect syntax near ';'.",
+      serverName: 'DESKTOP-GS9I0V6\\SQLEXPRESS',
+      procName: '',
+      lineNumber: 45
+    }
+  },
+  number: 102,
+  lineNumber: 45,
+  state: 1,
+  class: 15,
+  serverName: 'DESKTOP-GS9I0V6\\SQLEXPRESS',
+  procName: '',
+  precedingErrors: []
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+Error initializing table: RequestError: Windowed functions can only appear in the SELECT or ORDER BY clauses.
+    at handleError (D:\Admin\backend\node_modules\mssql\lib\tedious\request.js:384:15)
+    at Connection.emit (node:events:524:28)
+    at Connection.emit (D:\Admin\backend\node_modules\tedious\lib\connection.js:970:18)
+    at RequestTokenHandler.onErrorMessage (D:\Admin\backend\node_modules\tedious\lib\token\handler.js:284:21)
+    at Readable.<anonymous> (D:\Admin\backend\node_modules\tedious\lib\token\token-stream-parser.js:19:33)
+    at Readable.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushObjectMode (node:internal/streams/readable:538:3)
+    at Readable.push (node:internal/streams/readable:393:5)
+    at nextAsync (node:internal/streams/from:194:22) {
+  code: 'EREQUEST',
+  originalError: Error: Windowed functions can only appear in the SELECT or ORDER BY clauses.
+      at handleError (D:\Admin\backend\node_modules\mssql\lib\tedious\request.js:382:19)
+      at Connection.emit (node:events:524:28)
+      at Connection.emit (D:\Admin\backend\node_modules\tedious\lib\connection.js:970:18)
+      at RequestTokenHandler.onErrorMessage (D:\Admin\backend\node_modules\tedious\lib\token\handler.js:284:21)
+      at Readable.<anonymous> (D:\Admin\backend\node_modules\tedious\lib\token\token-stream-parser.js:19:33)
+      at Readable.emit (node:events:524:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushObjectMode (node:internal/streams/readable:538:3)
+      at Readable.push (node:internal/streams/readable:393:5)
+      at nextAsync (node:internal/streams/from:194:22) {
+    info: ErrorMessageToken {
+      name: 'ERROR',
+      handlerName: 'onErrorMessage',
+      number: 4108,
+      state: 1,
+      class: 15,
+      message: 'Windowed functions can only appear in the SELECT or ORDER BY clauses.',
+      serverName: 'DESKTOP-GS9I0V6\\SQLEXPRESS',
+      procName: '',
+      lineNumber: 37
+    }
+  },
+  number: 4108,
+  lineNumber: 37,
+  state: 1,
+  class: 15,
+  serverName: 'DESKTOP-GS9I0V6\\SQLEXPRESS',
+  procName: '',
+  precedingErrors: []
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials a640c23a62f3a-b983365a1adsm458913466b.45 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials a640c23a62f3a-b983365a1adsm458913466b.45 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486fd9845a2sm494587935e9.6 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486fd9845a2sm494587935e9.6 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486fc4d90f4sm369098065e9.1 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486fc4d90f4sm369098065e9.1 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486ff109b95sm180306595e9.1 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486ff109b95sm180306595e9.1 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486ff1cb178sm75941115e9.29 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486ff1cb178sm75941115e9.29 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486fe82a030sm288209865e9.10 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486fe82a030sm288209865e9.10 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b644bf1c5sm30351928f8f.14 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b644bf1c5sm30351928f8f.14 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b647036e0sm28256540f8f.21 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b647036e0sm28256540f8f.21 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486fe867e41sm80528145e9.4 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486fe867e41sm80528145e9.4 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+API fetch failed, falling back to DB: 
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b64703c7fsm27878981f8f.23 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b64703c7fsm27878981f8f.23 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+API fetch failed, falling back to DB: 
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486f8ba4baesm521473835e9.13 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486f8ba4baesm521473835e9.13 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486ff19d452sm77482795e9.19 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486ff19d452sm77482795e9.19 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+API fetch failed, falling back to DB: 
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b647036e0sm28282564f8f.21 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b647036e0sm28282564f8f.21 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+API fetch failed, falling back to DB: 
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486fe967c64sm263047575e9.2 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486fe967c64sm263047575e9.2 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b644acb52sm29676691f8f.7 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b644acb52sm29676691f8f.7 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials a640c23a62f3a-b9833871003sm471551166b.54 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials a640c23a62f3a-b9833871003sm471551166b.54 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486ff109b95sm181345025e9.1 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486ff109b95sm181345025e9.1 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-487004e7bc4sm104187515e9.2 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-487004e7bc4sm104187515e9.2 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486ff1ce0b9sm101199485e9.6 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486ff1ce0b9sm101199485e9.6 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486ff118bb4sm121202775e9.2 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486ff118bb4sm121202775e9.2 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: EMPLOYEE_LOGIN, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b64711f58sm28538862f8f.29 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b64711f58sm28538862f8f.29 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b6470b243sm28865050f8f.26 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b6470b243sm28865050f8f.26 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials a640c23a62f3a-b98335ddfa1sm458739366b.32 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials a640c23a62f3a-b98335ddfa1sm458739366b.32 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486f8b949e1sm560437405e9.9 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486f8b949e1sm560437405e9.9 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486fe82a030sm289011455e9.10 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486fe82a030sm289011455e9.10 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-487004e7bc4sm104356885e9.2 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-487004e7bc4sm104356885e9.2 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b644ae619sm29573890f8f.5 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b644ae619sm29573890f8f.5 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b64711f58sm28562250f8f.29 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b64711f58sm28562250f8f.29 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b64717e97sm29936481f8f.35 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-43b64717e97sm29936481f8f.35 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486fe8367d8sm318739985e9.14 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486fe8367d8sm318739985e9.14 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486f8aacc73sm313112255e9.0 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486f8aacc73sm313112255e9.0 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_EMPLOYEES, module: Employee. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_VENDORS, module: Vendor. Using fallback: unknown@pragyavani.com
+[saveLog Warning] user-email header missing in request for action: FETCH_ALL_QUOTATIONS, module: Quotation. Using fallback: unknown@pragyavani.com
+❌ Error sending email notification: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486ff1dd9f1sm111475445e9.8 - gsmtp
+    at SMTPConnection._formatError (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:1588:34)
+    at SMTPConnection.<anonymous> (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:556:26)
+    at SMTPConnection._processResponse (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:993:20)
+    at SMTPConnection._onData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:774:14)
+    at SMTPConnection._onSocketData (D:\Admin\backend\node_modules\nodemailer\lib\smtp-connection\index.js:195:44)
+    at TLSSocket.emit (node:events:524:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5) {
+  code: 'EAUTH',
+  response: '535-5.7.8 Username and Password not accepted. For more information, go to\n' +
+    '535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-486ff1dd9f1sm111475445e9.8 - gsmtp',
+  responseCode: 535,
+  command: 'AUTH PLAIN'
+}

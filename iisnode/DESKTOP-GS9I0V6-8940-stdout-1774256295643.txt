@@ -1,0 +1,1370 @@
+✅ HTTP Server running on port \\.\pipe\4cc1540e-b206-423c-8b7d-73c4ebfc9210
+✅ Connected to MSSQL Database
+✅ Connected to MSSQL Database
+✅ Connected to MSSQL Database for Account Payments
+Connected to MSSQL
+Connected to MSSQL
+✅ Connected to MSSQL Employee Database
+✅ Connected to MSSQL Database
+✅ Connected to MSSQL Database
+✅ Connected to MSSQL Database
+✅ Connected to MSSQL Database for TaskAttendance
+Connected to MSSQL Database (Reviews)
+✅ Connected to MSSQL Database for Attendance
+Connected to MSSQL for Invoices
+✅ Connected to MSSQL Database for Purchase Orders
+✅ Connected to MSSQL Database
+Connected to MSSQL for EmployeeData
+✅ Connected to MSSQL Database
+✅ Connected to MSSQL Database for Leaves
+✅ Connected to MSSQL Database
+✅ Connected to MSSQL Database
+✅ Connected to MSSQL Database for WCC
+✅ Connected to MSSQL Database for Challan
+✅ Connected to MSSQL Database
+✅ Connected to MSSQL Database for Face Attendance
+✅ Connected to MSSQL Database for Face Employee
+✅ Connected to MSSQL Database for Assets
+✅ Connected to MSSQL Database for Offer Letters
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca17-Tqo1ygsIcoqCmgedJPNv59H8h+Q\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /notification/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"bd-83nw+KB4L3uzT/zh+vXArOCGFzQ\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/notification/getAll"}
+Quotations table initialized
+✅ Project Execution table initialized
+✅ Attendance table initialized
+✅ faceAttendence table initialized
+✅ Tasks table initialized
+✅ faceEmp table initialized
+✅ Notifications table initialized
+✅ Attendance table initialized
+✅ Assets Handover table initialized
+✅ Leaves table initialized
+✅ Payroll table initialized
+✅ Stock tables initialized
+✅ VisitSites table initialized
+✅ Database tables checked and initialized if necessary
+✅ PurchaseOrders and PurchaseOrderItems tables initialized
+✅ Challan and Challan_Materials tables initialized
+✅ WCC and WCC_Items tables initialized
+✅ Payment request tables (miscellaneous_requests and project_requests) initialized
+✅ Initial leave balances set
+✅ All tables initialized (presale_data, targets, incentives, sales_ClosedealIncentiveBilling)
+✅ Customers table initialized and passwords updated
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+✅ OfferLetters table initialized
+✅ Attendences table initialized successfully
+EmployeeData table initialized and family contact fields added (if missing).
+Invoices and Payments tables initialized
+✅ Account Payments table initialized
+✅ Employees and OTP tables and default user initialization completed
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employeedata/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"1af42-RncHFSHk7i4oQXkCKAP8hzumThE\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employeedata/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"c0baf-PPzeYqeI7tD0zG9y2Ps6vNLe028\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /invoice/getall from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"892b7-C170uZhdJzv8QSLEaVEwId5eVKU\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/invoice/getall"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project_execution/get-all-projects from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"4474-hxcRxUeSJG1YmhjX+3t+LlSBzcM\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project_execution/get-all-projects"}
+Request received: /get-all-projects at 2026-03-23T08:58:18.650Z
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /Uploads/employeeData/1766046825590-WhatsApp%20Image%202025-12-13%20at%2020.48.30_f4b28d82%20-%20Copy.jpg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-modified-since":"Thu, 18 Dec 2025 08:33:45 GMT","if-none-match":"W/\"d086-19b3097fc80\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/Uploads/employeeData/1766046825590-WhatsApp%20Image%202025-12-13%20at%2020.48.30_f4b28d82%20-%20Copy.jpg"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /notification/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"bd-83nw+KB4L3uzT/zh+vXArOCGFzQ\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"pawan@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/notification/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: POST /api/task/get from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"32","content-type":"application/json","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","user-email":"pawan@pragyavani.com","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/api/task/get"}
+POST /task/get {
+  body: { email: 'pawan@pragyavani.com' },
+  headers: {
+    connection: 'keep-alive',
+    'content-length': '32',
+    'content-type': 'application/json',
+    accept: 'application/json, text/plain, */*',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-US,en;q=0.9',
+    authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NjI0MCwiZW1haWwiOiJwYXdhbkBwcmFneWF2YW5pLmNvbSIsInJvbGUiOiJlbXBsb3llZSIsImFjY2Vzc0FsbG93ZWQiOnsiRGFzaGJvYXJkIjpbInZpZXciXSwiUHJvamVjdCI6WyJ2aWV3IiwiZWRpdCJdLCJQYXltZW50UmVxdWVzdCI6WyJ2aWV3IiwiZWRpdCJdLCJVc2VyIjpbXSwiUGVyZm9ybWFuY2VSZXZpZXciOltdLCJTZXJ2aWNlVmVuZG9yIjpbImVkaXQiLCJ2aWV3Il0sIlZlbmRvciI6WyJ2aWV3IiwiZWRpdCJdLCJNYXRlcmlhbFZlbmRvciI6WyJ2aWV3IiwiZWRpdCJdLCJRdW90YXRpb24iOlsidmlldyIsImVkaXQiXSwiV2NjIjpbInZpZXciLCJlZGl0Il0sIlZpc2l0U2l0ZSI6WyJ2aWV3IiwiZWRpdCJdLCJDaGFsbGFuIjpbInZpZXciLCJlZGl0Il19LCJpYXQiOjE3NzQyNDI4NDksImV4cCI6MTc3NDMyOTI0OX0.4POjE1Z8bZt3ymedzaiboF0lfVnqzkPJk06Hye5A0nQ',
+    host: 'backapi.pragyacode.com',
+    referer: 'https://admin.pragyacode.com/',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36',
+    'sec-ch-ua-platform': '"Windows"',
+    'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Google Chrome";v="146"',
+    'sec-ch-ua-mobile': '?0',
+    'user-email': 'pawan@pragyavani.com',
+    origin: 'https://admin.pragyacode.com',
+    'sec-fetch-site': 'same-site',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    priority: 'u=1, i',
+    'x-original-url': '/api/task/get'
+  }
+}
+Database connected
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /invoice/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"892b7-C170uZhdJzv8QSLEaVEwId5eVKU\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"pawan@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/invoice/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /attendances/get from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"1b25da-QhY9rNby3k0wwhTKvnH+0dceSyo\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"pawan@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/attendances/get"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"ca17-Tqo1ygsIcoqCmgedJPNv59H8h+Q\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"pawan@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+Tasks retrieved [
+  {
+    id: 32568,
+    formattedTaskId: 'TASK568',
+    name: 'PID914 ROHTAK',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-03T16:47:21.377Z,
+    comment: 'The devices are not deleverd today so vender alien is  tommrow'
+  },
+  {
+    id: 32569,
+    formattedTaskId: 'TASK569',
+    name: 'PID0909 Dehradun',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-03T16:47:21.380Z,
+    comment: 'The dehradun location is not preper for installation so it is done after 3 days'
+  },
+  {
+    id: 32570,
+    formattedTaskId: 'TASK570',
+    name: 'PID914 ROHTAK',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-03T16:47:21.387Z,
+    comment: 'The devices are not deleverd today so vender alien is  tommrow'
+  },
+  {
+    id: 32571,
+    formattedTaskId: 'TASK571',
+    name: 'PID0909 Dehradun',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-03T16:47:21.387Z,
+    comment: 'The dehradun location is not preper for installation so it is done after 3 days'
+  },
+  {
+    id: 32572,
+    formattedTaskId: 'TASK572',
+    name: 'traning network conifugernation',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-03T16:47:21.390Z,
+    comment: 'The devices are not deleverd today so vender alien is  tommrow'
+  },
+  {
+    id: 32609,
+    formattedTaskId: 'TASK609',
+    name: 'PID914 ROHTAK',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-04T10:21:56.257Z,
+    comment: 'alien vender for new location Feroke Hub_FRK 3765 . and it is done tommrow'
+  },
+  {
+    id: 32610,
+    formattedTaskId: 'TASK610',
+    name: 'PID0915 prayaraj',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-04T10:21:56.260Z,
+    comment: 'The devices are not deleverd today so vender alien is tommrow'
+  },
+  {
+    id: 32611,
+    formattedTaskId: 'TASK611',
+    name: 'PID0916 RAJKOT',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-04T10:21:56.267Z,
+    comment: 'alien vender for new location \tFeroke Hub_FRK\t3765 . and it is done tommrow'
+  },
+  {
+    id: 32612,
+    formattedTaskId: 'TASK612',
+    name: 'PID0910 JAIPUR',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-04T10:21:56.270Z,
+    comment: 'The devices are not deleverd today so vender alien is tommrow'
+  },
+  {
+    id: 32613,
+    formattedTaskId: 'TASK613',
+    name: 'TRANING IN NETWORK CONIFUGERATION',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-04T10:21:56.270Z,
+    comment: 'technisen alien for new location PID0919 it is done tommrow'
+  },
+  {
+    id: 32687,
+    formattedTaskId: 'TASK687',
+    name: 'PID0919 Hyderabad',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-05T10:25:41.670Z,
+    comment: 'traning with ids devices and nvr and hdd in office'
+  },
+  {
+    id: 32688,
+    formattedTaskId: 'TASK688',
+    name: 'TRANING IN NETWORK CONIFUGERATION',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-05T10:25:41.680Z,
+    comment: 'traning with ids devices and nvr and hdd in office'
+  },
+  {
+    id: 32689,
+    formattedTaskId: 'TASK689',
+    name: 'PID0919 Hyderabad',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-05T10:25:41.683Z,
+    comment: 'traning with ids devices and nvr and hdd in office'
+  },
+  {
+    id: 32690,
+    formattedTaskId: 'TASK690',
+    name: 'TRANING IN NETWORK CONIFUGERATION',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-05T10:25:41.687Z,
+    comment: 'traning with ids devices and nvr and hdd in office'
+  },
+  {
+    id: 32691,
+    formattedTaskId: 'TASK691',
+    name: 'PID0917 Chhatisgarh',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-05T10:25:41.693Z,
+    comment: 'traning with ids devices and nvr and hdd in office'
+  },
+  {
+    id: 32778,
+    formattedTaskId: 'TASK778',
+    name: 'TRANING IN NETWORK CONIFUGERATION',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-06T10:26:48.967Z,
+    comment: 'Vendar alien for telengana it is done on monday .\n\n\n\n'
+  },
+  {
+    id: 32779,
+    formattedTaskId: 'TASK779',
+    name: 'PID019  Telangana',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-06T10:26:48.973Z,
+    comment: 'traning with nvr device and camareas ip confiugration in office'
+  },
+  {
+    id: 32780,
+    formattedTaskId: 'TASK780',
+    name: 'PID019  Telangana',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-06T10:26:48.977Z,
+    comment: 'Vendar alien for telengana it is done on monday .'
+  },
+  {
+    id: 32781,
+    formattedTaskId: 'TASK781',
+    name: 'PID019  Telangana',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-06T10:26:48.980Z,
+    comment: 'Vendar alien for telengana it is done on monday .'
+  },
+  {
+    id: 32782,
+    formattedTaskId: 'TASK782',
+    name: 'TRANING IN NETWORK CONIFUGERATION',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-06T10:26:48.980Z,
+    comment: 'traning with nvr device and camareas ip confiugration  in office'
+  },
+  {
+    id: 32873,
+    formattedTaskId: 'TASK873',
+    name: 'PID0919',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-08T10:49:03.600Z,
+    comment: 'PID 0919 telangana work in progress it is done on tommrow'
+  },
+  {
+    id: 32874,
+    formattedTaskId: 'TASK874',
+    name: 'TRANING WITH NETWORK CONFIGURATION',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-08T10:49:03.600Z,
+    comment: 'PID 0919 telangana work in progress it is done on tommrow'
+  },
+  {
+    id: 32875,
+    formattedTaskId: 'TASK875',
+    name: 'PID0909',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-08T10:49:03.603Z,
+    comment: ' vender aliened PID0928 firokhe hub and it is done on tommrow '
+  },
+  {
+    id: 32876,
+    formattedTaskId: 'TASK876',
+    name: 'TRANING WITH NETWORK CONFIGURATION',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-08T10:49:03.603Z,
+    comment: 'PID 0919 telangana work in progress it is done on tommrow'
+  },
+  {
+    id: 32877,
+    formattedTaskId: 'TASK877',
+    name: 'PID0919',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-08T10:49:03.603Z,
+    comment: 'PID 0919 telangana work in progress it is done on tommrow '
+  },
+  {
+    id: 33953,
+    formattedTaskId: 'TASK953',
+    name: 'Pid0909',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-09T10:37:41.187Z,
+    comment: 'is this location some work are not completed so this id done tommrow'
+  },
+  {
+    id: 33954,
+    formattedTaskId: 'TASK954',
+    name: 'Pid0919',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-09T10:37:41.197Z,
+    comment: 'is this location some work are not completed so this id done tommrow'
+  },
+  {
+    id: 33955,
+    formattedTaskId: 'TASK955',
+    name: 'Pid0909',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-09T10:37:41.197Z,
+    comment: 'is this location some work are not completed so this id done tommrow'
+  },
+  {
+    id: 33956,
+    formattedTaskId: 'TASK956',
+    name: 'pid0919',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-09T10:37:41.200Z,
+    comment: 'is this location some work are not completed so this id done tommrow'
+  },
+  {
+    id: 33957,
+    formattedTaskId: 'TASK957',
+    name: 'treaning with network conifiguration',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-09T10:37:41.200Z,
+    comment: 'conifiguration some ids devices for two location in office .'
+  },
+  {
+    id: 34029,
+    formattedTaskId: 'TASK029',
+    name: 'treaning with network conifiguration',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-10T10:27:08.630Z,
+    comment: 'traning with wifi ip conifeguration and router in office .'
+  },
+  {
+    id: 34030,
+    formattedTaskId: 'TASK030',
+    name: 'PID0919 DONE TODAY',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-10T10:27:08.640Z,
+    comment: 'half work is completed . today vender not gone on site so it is done tommrorw'
+  },
+  {
+    id: 34031,
+    formattedTaskId: 'TASK031',
+    name: 'PID0909',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-10T10:27:08.643Z,
+    comment: 'PID0919 Somajiguda hayderabad telengana work is completed all devices is working properly.\n' +
+      '\n' +
+      '\n'
+  },
+  {
+    id: 34032,
+    formattedTaskId: 'TASK032',
+    name: 'PID0919',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-10T10:27:08.647Z,
+    comment: 'PID0919 Somajiguda hayderabad telengana work is completed all devices is working properly.'
+  },
+  {
+    id: 34033,
+    formattedTaskId: 'TASK033',
+    name: 'PID0909',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-10T10:27:08.650Z,
+    comment: 'half work is completed . today vender not gone on site so it is done tommrorw'
+  },
+  {
+    id: 34186,
+    formattedTaskId: 'TASK186',
+    name: 'PID0868',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-12T10:31:37.730Z,
+    comment: 'PID0750 renaming and ip changing all cameras are working .'
+  },
+  {
+    id: 34187,
+    formattedTaskId: 'TASK187',
+    name: 'PID0918',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-12T10:31:37.743Z,
+    comment: 'PID0750 renaming and ip changing all cameras are working .'
+  },
+  {
+    id: 34188,
+    formattedTaskId: 'TASK188',
+    name: 'PID0917',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-12T10:31:37.747Z,
+    comment: 'PID0750 renaming and ip changing all cameras are working .'
+  },
+  {
+    id: 34189,
+    formattedTaskId: 'TASK189',
+    name: 'traning with network conifeguration ',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-12T10:31:37.747Z,
+    comment: 'configur the ids devices and ready  deleverd from office .'
+  },
+  {
+    id: 34190,
+    formattedTaskId: 'TASK190',
+    name: 'PID0918',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-12T10:31:37.750Z,
+    comment: 'PID0750 renaming and ip changing all cameras are working .'
+  },
+  {
+    id: 34222,
+    formattedTaskId: 'TASK222',
+    name: 'PID0750',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-13T10:21:44.243Z,
+    comment: 'work is completed PID0750 rewari location all cameras are working properly .'
+  },
+  {
+    id: 34223,
+    formattedTaskId: 'TASK223',
+    name: 'PID0750',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-13T10:21:44.253Z,
+    comment: 'work is completed PID0750 rewari location all cameras are working properly .'
+  },
+  {
+    id: 34224,
+    formattedTaskId: 'TASK224',
+    name: 'traning network configuration',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-13T10:21:44.257Z,
+    comment: 'configure ids devices jaipur , Rajkot , Prayagraj location in office.'
+  },
+  {
+    id: 34225,
+    formattedTaskId: 'TASK225',
+    name: 'traning network configuration',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-13T10:21:44.260Z,
+    comment: 'configure ids devices jaipur , Rajkot , Prayagraj location in office.'
+  },
+  {
+    id: 34226,
+    formattedTaskId: 'TASK226',
+    name: 'PID0750',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-13T10:21:44.260Z,
+    comment: 'work is completed PID0750 rewari location all cameras are working properly .'
+  },
+  {
+    id: 34302,
+    formattedTaskId: 'TASK302',
+    name: 'traning network configuration',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-15T10:19:36.570Z,
+    comment: 'traning and configuration some ids divecs for new location .'
+  },
+  {
+    id: 34303,
+    formattedTaskId: 'TASK303',
+    name: 'PID0914',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-15T10:19:36.573Z,
+    comment: 'PID 0914 in this location material are not deleverd today'
+  },
+  {
+    id: 34304,
+    formattedTaskId: 'TASK304',
+    name: 'PID0916',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-15T10:19:36.577Z,
+    comment: 'PID 0916 Vender will be align it is done tommrow .'
+  },
+  {
+    id: 34305,
+    formattedTaskId: 'TASK305',
+    name: 'traning network configuration',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-15T10:19:36.577Z,
+    comment: 'traning and configuration some ids divecs for new location .'
+  },
+  {
+    id: 34306,
+    formattedTaskId: 'TASK306',
+    name: 'PID0916',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-15T10:19:36.580Z,
+    comment: 'PID 0916 Vender will be align it is done tommrow .'
+  },
+  {
+    id: 34402,
+    formattedTaskId: 'TASK402',
+    name: 'PIDF0916',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-16T10:28:05.400Z,
+    comment: 'PID0916 vender is alredy aligen but devices is not deleverd today so it is done tommrow'
+  },
+  {
+    id: 34403,
+    formattedTaskId: 'TASK403',
+    name: 'PIDF0914',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-16T10:28:05.403Z,
+    comment: 'PID0914 vender is alredy aligen but devices is not deleverd today so it is done tommrow'
+  },
+  {
+    id: 34404,
+    formattedTaskId: 'TASK404',
+    name: 'traning with network configuration ',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-16T10:28:05.407Z,
+    comment: 'work is completed working properley ids devices in Lajpat nagar delhi '
+  },
+  {
+    id: 34405,
+    formattedTaskId: 'TASK405',
+    name: 'manage limlight cloud system',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-16T10:28:05.410Z,
+    comment: 'work is completed working properley ids devices in Lajpat nagar delhi '
+  },
+  {
+    id: 34406,
+    formattedTaskId: 'TASK406',
+    name: 'traning with network configuration ',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-16T10:28:05.410Z,
+    comment: 'work is completed working properley ids devices in Lajpat nagar delhi '
+  },
+  {
+    id: 34474,
+    formattedTaskId: 'TASK474',
+    name: 'traning with network configuration',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-17T10:22:14.673Z,
+    comment: 'sindhu bhavan Limelight all devices is working properally in cloud'
+  },
+  {
+    id: 34475,
+    formattedTaskId: 'TASK475',
+    name: 'manage limelight cloud system',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-17T10:22:14.680Z,
+    comment: 'sindhu bhavan  Limelight all devices is working properally in cloud'
+  },
+  {
+    id: 34520,
+    formattedTaskId: 'TASK520',
+    name: 'pid0917',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-17T10:47:57.603Z,
+    comment: 'sindhu bhavan Limelight all devices is working properally in cloud\n\n\n'
+  },
+  {
+    id: 34521,
+    formattedTaskId: 'TASK521',
+    name: 'pid0918',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-17T10:47:57.607Z,
+    comment: 'sindhu bhavan Limelight all devices is working properally in cloud\n\n\n'
+  },
+  {
+    id: 34522,
+    formattedTaskId: 'TASK522',
+    name: 'PID0917',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-17T10:47:57.610Z,
+    comment: 'PID 0917 Raipur material is deleverd and vender is aligen alredy so it is done tommrow '
+  },
+  {
+    id: 34523,
+    formattedTaskId: 'TASK523',
+    name: 'PID0914',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-17T10:47:57.610Z,
+    comment: 'sindhu bhavan Limelight all devices is working properally in cloud\n\n\n'
+  },
+  {
+    id: 34524,
+    formattedTaskId: 'TASK524',
+    name: 'PID0915',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-17T10:47:57.613Z,
+    comment: 'PID 0915 civil line prayaragraj material are no deleverd .'
+  },
+  {
+    id: 34594,
+    formattedTaskId: 'TASK594',
+    name: 'PID0918 Hayderabad telengana',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-18T10:47:13.527Z,
+    comment: 'in this location vender is aligen and it is done tommrow .'
+  },
+  {
+    id: 34595,
+    formattedTaskId: 'TASK595',
+    name: 'PID 0917 Raipur chhattisgarh',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-18T10:47:13.530Z,
+    comment: 'in this location material are not deleverd so it is complet after deleverd'
+  },
+  {
+    id: 34596,
+    formattedTaskId: 'TASK596',
+    name: 'manage limelight cloud system inorbit hubali',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-18T10:47:13.537Z,
+    comment: 'inorbit hubail limelight lacation the problem is not solve without local veneder .'
+  },
+  {
+    id: 34597,
+    formattedTaskId: 'TASK597',
+    name: 'pid0915 prayagraj',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-18T10:47:13.547Z,
+    comment: '\n' +
+      'in this location material are not deleverd so it is complet after deleverd'
+  },
+  {
+    id: 34598,
+    formattedTaskId: 'TASK598',
+    name: 'PID0914 Rohatak haryana',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-18T10:47:13.557Z,
+    comment: '\n' +
+      'in this location material are not deleverd so it is complet after deleverd'
+  },
+  {
+    id: 34696,
+    formattedTaskId: 'TASK696',
+    name: 'PID0918 Haydrabad telangana',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-19T10:39:50.380Z,
+    comment: 'the old vender is not gioing there so new vender is complet tommrorw'
+  },
+  {
+    id: 34697,
+    formattedTaskId: 'TASK697',
+    name: 'PID0917 pandri raipur',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-19T10:39:50.387Z,
+    comment: 'material is not deleverd on this so work is done after deleverd'
+  },
+  {
+    id: 34698,
+    formattedTaskId: 'TASK698',
+    name: 'PID0916 rajkot',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-19T10:39:50.390Z,
+    comment: 'today material will be deleverd so it is done after aligen vender '
+  },
+  {
+    id: 34699,
+    formattedTaskId: 'TASK699',
+    name: 'PID0914 Rohtak Haryana',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-19T10:39:50.393Z,
+    comment: 'today material will be deleverd and vender aligen so it is done tommrow'
+  },
+  {
+    id: 34700,
+    formattedTaskId: 'TASK700',
+    name: 'Traning with network configuration',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2025-12-19T10:39:50.393Z,
+    comment: 'configure bhopal location ids devices and amplifire it is done '
+  },
+  {
+    id: 39208,
+    formattedTaskId: 'TASK208',
+    name: 'PID0918 haydrabad for ids installation',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-21T11:54:51.927Z,
+    comment: 'in the hydrabad location all ids devces are installed and working . '
+  },
+  {
+    id: 39210,
+    formattedTaskId: 'TASK210',
+    name: 'PID0918 haydrabad for ids installation ',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-21T11:54:51.937Z,
+    comment: 'in the hydrabad location all ids devces are installed and working .'
+  },
+  {
+    id: 39211,
+    formattedTaskId: 'TASK211',
+    name: 'traning with network configuration ',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-21T11:54:51.943Z,
+    comment: null
+  },
+  {
+    id: 39213,
+    formattedTaskId: 'TASK213',
+    name: 'vender alien for auriya hub Pid 1077',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-21T12:22:56.870Z,
+    comment: 'all devices are configured and dispatches kolkata location Pid 1212 .'
+  },
+  {
+    id: 39214,
+    formattedTaskId: 'TASK214',
+    name: 'PID 0918 haydrabad ids installation',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-21T12:22:56.870Z,
+    comment: 'devices are installed and working properly in pid 0918 hydrabad location'
+  },
+  {
+    id: 39215,
+    formattedTaskId: 'TASK215',
+    name: 'vender alien for auriya hub Pid 1077',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-21T12:22:56.870Z,
+    comment: 'this location is manage by anjani and it is completed today . '
+  },
+  {
+    id: 39216,
+    formattedTaskId: 'TASK216',
+    name: 'PID 0918 haydrabad ids installation',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-21T12:22:56.873Z,
+    comment: 'devices are installed and working properly in pid 0918 hydrabad location\n' +
+      '\n' +
+      '\n'
+  },
+  {
+    id: 39217,
+    formattedTaskId: 'TASK217',
+    name: 'traning with network configuration',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-21T12:22:56.883Z,
+    comment: 'in this location material are configured and its delverd todat '
+  },
+  {
+    id: 39266,
+    formattedTaskId: 'TASK266',
+    name: 'PID0918 hydrabad ids installation',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-22T10:28:24.697Z,
+    comment: 'devices are installed and working properly in pid 0918 hydrabad location\n' +
+      '\n' +
+      '\n'
+  },
+  {
+    id: 39267,
+    formattedTaskId: 'TASK267',
+    name: 'cinfiguration devics for kolkata location',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-22T10:28:24.700Z,
+    comment: 'all devices are configured and dispatches kolkata location Pid 1212 . '
+  },
+  {
+    id: 39268,
+    formattedTaskId: 'TASK268',
+    name: 'PID0918 hydrabad ids installation',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-22T10:28:24.700Z,
+    comment: 'devices are installed and working properly in pid 0918 hydrabad location\n' +
+      '\n' +
+      '\n'
+  },
+  {
+    id: 39269,
+    formattedTaskId: 'TASK269',
+    name: 'traning with netwowk configuration ',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-22T10:28:24.700Z,
+    comment: 'all devices are configured and dispatches kolkata location Pid 1212 .'
+  },
+  {
+    id: 39270,
+    formattedTaskId: 'TASK270',
+    name: 'cinfiguration devics for kolkata location',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-22T10:28:24.703Z,
+    comment: null
+  },
+  {
+    id: 39398,
+    formattedTaskId: 'TASK398',
+    name: 'PID1212 kolkata ',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-23T10:52:38.190Z,
+    comment: 'material are dispeched  and it is completd after  delevrd . '
+  },
+  {
+    id: 39399,
+    formattedTaskId: 'TASK399',
+    name: 'Gaur city mall configuration work',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-23T10:52:38.197Z,
+    comment: 'in this location material is out off stok so it is done after aviliable '
+  },
+  {
+    id: 39400,
+    formattedTaskId: 'TASK400',
+    name: 'taraning with newtwork configuration ',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-23T10:52:38.200Z,
+    comment: 'configure camaras and id system for kolkata location '
+  },
+  {
+    id: 39401,
+    formattedTaskId: 'TASK401',
+    name: 'PID1212 kolkata ',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-23T10:52:38.203Z,
+    comment: 'material are dispeched and it is completd after delevrd .'
+  },
+  {
+    id: 39402,
+    formattedTaskId: 'TASK402',
+    name: 'Gaur city mall configuration work',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-23T10:52:38.207Z,
+    comment: 'in this location material is out off stok so it is done after aviliable '
+  },
+  {
+    id: 39468,
+    formattedTaskId: 'TASK468',
+    name: 'Limelight dehradun 2 cameras not working ',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-24T11:35:38.537Z,
+    comment: 'one camera is offline pid0442 paschim vishar solved'
+  },
+  {
+    id: 39469,
+    formattedTaskId: 'TASK469',
+    name: 'Limelight Paschim vihar 2 cameras is not working',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-24T11:35:38.553Z,
+    comment: 'one camera is offline pid0442 paschim vishar solved'
+  },
+  {
+    id: 39470,
+    formattedTaskId: 'TASK470',
+    name: 'Limelight Rohini 1 cameras is not working',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-24T11:35:38.570Z,
+    comment: 'one camera is offline pid0754 paschim vishar solved'
+  },
+  {
+    id: 39471,
+    formattedTaskId: 'TASK471',
+    name: 'Limelight alambag 1 camras not working',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-24T11:35:38.573Z,
+    comment: 'one camera is offline pid0442 paschim vishar solved'
+  },
+  {
+    id: 39472,
+    formattedTaskId: 'TASK472',
+    name: 'traning with network configuration',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-24T11:35:38.577Z,
+    comment: 'one camera is offline pid0442 paschim vishar solved'
+  },
+  {
+    id: 39528,
+    formattedTaskId: 'TASK528',
+    name: 'Cctv installation at kanpur',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-25T12:20:55.963Z,
+    comment: null
+  },
+  {
+    id: 39529,
+    formattedTaskId: 'TASK529',
+    name: 'Delivering devices kanpur and unnao',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-25T12:20:55.977Z,
+    comment: null
+  },
+  {
+    id: 39530,
+    formattedTaskId: 'TASK530',
+    name: 'Traning with cctv installation ',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-25T12:20:55.980Z,
+    comment: null
+  },
+  {
+    id: 39531,
+    formattedTaskId: 'TASK531',
+    name: 'Traning with network configuration ',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-25T12:20:55.983Z,
+    comment: null
+  },
+  {
+    id: 39532,
+    formattedTaskId: 'TASK532',
+    name: 'Traning with cctv installation ',
+    status: 'Done',
+    userEmail: 'pawan@pragyavani.com',
+    createdBy: 'pawan@pragyavani.com',
+    createdAt: 2026-01-25T12:20:55.983Z,
+    comment: null
+  },
+  ... 180 more items
+]
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employeedata/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"1af42-RncHFSHk7i4oQXkCKAP8hzumThE\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employeedata/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"*/*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"c0518-AJ7dlSp2alshDH9hii6c3vxmTII\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","user-email":"pawan@pragyavani.com","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /quotation/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-none-match":"W/\"725f49-BYSFZFnqB13RWjAkvPRkQzzyCcs\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"pawan@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/quotation/getAll"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /Uploads/employeeData/1765621908297-WhatsApp%20Image%202025-12-13%20at%2015.58.25_a6902c05.jpg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","host":"backapi.pragyacode.com","if-modified-since":"Sat, 13 Dec 2025 10:31:48 GMT","if-none-match":"W/\"45cd-19b1744436a\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/Uploads/employeeData/1765621908297-WhatsApp%20Image%202025-12-13%20at%2015.58.25_a6902c05.jpg"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_0-1770198071457-169154645.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-modified-since":"Wed, 04 Feb 2026 09:41:11 GMT","if-none-match":"W/\"25cd1-19c2806f8c0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_0-1770198071457-169154645.jpeg"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_1-1770198071487-726221312.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-modified-since":"Wed, 04 Feb 2026 09:41:11 GMT","if-none-match":"W/\"22392-19c2806f8d6\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_1-1770198071487-726221312.jpeg"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /Vendor/GetVendor from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"5e024-SR6W4Yi6C3tmorWbbr88rinzBBk\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/Vendor/GetVendor"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /quotation/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"725f49-BYSFZFnqB13RWjAkvPRkQzzyCcs\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/quotation/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: POST /project/update from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"2636","content-type":"multipart/form-data; boundary=----WebKitFormBoundary8HJxUnJpYz7XB4If","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","user-email":"rudransh@pragyavani.com","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/update"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"c0dae-VBLLPuq2Y2+8GsN3VY8usUye1WI\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /invoice/getall from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"892b7-C170uZhdJzv8QSLEaVEwId5eVKU\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/invoice/getall"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project_execution/get-all-projects from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"4474-hxcRxUeSJG1YmhjX+3t+LlSBzcM\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project_execution/get-all-projects"}
+Request received: /get-all-projects at 2026-03-23T09:01:35.141Z
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_0-1770198117520-567316295.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_0-1770198117520-567316295.jpeg"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /Vendor/GetVendor from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"5e024-SR6W4Yi6C3tmorWbbr88rinzBBk\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/Vendor/GetVendor"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /quotation/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"725f49-BYSFZFnqB13RWjAkvPRkQzzyCcs\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/quotation/getAll"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_1-1770198117531-6132264.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_1-1770198117531-6132264.jpeg"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: POST /project/update from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"2609","content-type":"multipart/form-data; boundary=----WebKitFormBoundary5NtAQBg4QdQAvgWD","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","user-email":"rudransh@pragyavani.com","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/update"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"c0dae-VBLLPuq2Y2+8GsN3VY8usUye1WI\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /invoice/getall from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"892b7-C170uZhdJzv8QSLEaVEwId5eVKU\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/invoice/getall"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project_execution/get-all-projects from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"4474-hxcRxUeSJG1YmhjX+3t+LlSBzcM\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project_execution/get-all-projects"}
+Request received: /get-all-projects at 2026-03-23T09:02:19.448Z
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_0-1770198224864-115290946.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_0-1770198224864-115290946.jpeg"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /quotation/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"725f49-BYSFZFnqB13RWjAkvPRkQzzyCcs\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/quotation/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /Vendor/GetVendor from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"5e024-SR6W4Yi6C3tmorWbbr88rinzBBk\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/Vendor/GetVendor"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_1-1770198224874-330523763.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_1-1770198224874-330523763.jpeg"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: POST /project/update from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"2654","content-type":"multipart/form-data; boundary=----WebKitFormBoundaryVAq7usg42SCaZh04","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","user-email":"rudransh@pragyavani.com","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/update"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"c0dae-VBLLPuq2Y2+8GsN3VY8usUye1WI\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /invoice/getall from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"892b7-C170uZhdJzv8QSLEaVEwId5eVKU\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/invoice/getall"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project_execution/get-all-projects from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"4474-hxcRxUeSJG1YmhjX+3t+LlSBzcM\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project_execution/get-all-projects"}
+Request received: /get-all-projects at 2026-03-23T09:03:23.468Z
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /Vendor/GetVendor from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"5e024-SR6W4Yi6C3tmorWbbr88rinzBBk\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/Vendor/GetVendor"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /quotation/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"725f49-BYSFZFnqB13RWjAkvPRkQzzyCcs\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/quotation/getAll"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_0-1770187183842-388232633.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_0-1770187183842-388232633.jpeg"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_1-1770187184958-301696426.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_1-1770187184958-301696426.jpeg"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: POST /project/update from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"2547","content-type":"multipart/form-data; boundary=----WebKitFormBoundaryWxQufwTQ0xligJnH","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","user-email":"deepak@pragyavani.com","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/update"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"c0dae-VBLLPuq2Y2+8GsN3VY8usUye1WI\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /invoice/getall from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"892b7-C170uZhdJzv8QSLEaVEwId5eVKU\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/invoice/getall"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project_execution/get-all-projects from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"4474-hxcRxUeSJG1YmhjX+3t+LlSBzcM\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project_execution/get-all-projects"}
+Request received: /get-all-projects at 2026-03-23T09:04:56.025Z
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /Vendor/GetVendor from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"5e024-SR6W4Yi6C3tmorWbbr88rinzBBk\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/Vendor/GetVendor"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /quotation/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"725f49-BYSFZFnqB13RWjAkvPRkQzzyCcs\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/quotation/getAll"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_0-1770199832671-521830855.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_0-1770199832671-521830855.jpeg"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_1-1770199832687-948758995.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_1-1770199832687-948758995.jpeg"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: POST /project/update from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"2586","content-type":"multipart/form-data; boundary=----WebKitFormBoundaryjYyJqoGbPcQY245a","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","user-email":"rudransh@pragyavani.com","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/update"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"c0dae-VBLLPuq2Y2+8GsN3VY8usUye1WI\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /invoice/getall from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"892b7-C170uZhdJzv8QSLEaVEwId5eVKU\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/invoice/getall"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project_execution/get-all-projects from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"4474-hxcRxUeSJG1YmhjX+3t+LlSBzcM\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project_execution/get-all-projects"}
+Request received: /get-all-projects at 2026-03-23T09:05:49.316Z
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /Vendor/GetVendor from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"5e024-SR6W4Yi6C3tmorWbbr88rinzBBk\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/Vendor/GetVendor"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /quotation/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"725f49-BYSFZFnqB13RWjAkvPRkQzzyCcs\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/quotation/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_0-1770188544718-852072907.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_0-1770188544718-852072907.jpeg"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_1-1770188544735-236672814.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_1-1770188544735-236672814.jpeg"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: POST /project/update from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"2677","content-type":"multipart/form-data; boundary=----WebKitFormBoundaryuIjaU2SLlobsbLvQ","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","user-email":"anjanipathak@pragyavani.com","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/update"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"c0dae-VBLLPuq2Y2+8GsN3VY8usUye1WI\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /invoice/getall from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"892b7-C170uZhdJzv8QSLEaVEwId5eVKU\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/invoice/getall"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /project_execution/get-all-projects from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"4474-hxcRxUeSJG1YmhjX+3t+LlSBzcM\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","user-email":"anjanipathak@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project_execution/get-all-projects"}
+Request received: /get-all-projects at 2026-03-23T09:06:37.909Z
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_0-1770188814895-25390638.png from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_0-1770188814895-25390638.png"}
+CORS Check - Origin: undefined, Allowed: No
+Request: GET /uploads/project-documents/supportingDocument_1-1770188814945-586049694.jpeg from undefined with headers: {"connection":"keep-alive","content-length":"0","accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","sec-fetch-site":"same-site","sec-fetch-mode":"no-cors","sec-fetch-dest":"image","priority":"i","x-original-url":"/uploads/project-documents/supportingDocument_1-1770188814945-586049694.jpeg"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /employee/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /Vendor/GetVendor from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"5e024-SR6W4Yi6C3tmorWbbr88rinzBBk\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/Vendor/GetVendor"}
+CORS Check - Origin: https://admin.pragyacode.com, Allowed: Yes
+Request: GET /quotation/getAll from https://admin.pragyacode.com with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-GB,en;q=0.9,en-US;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"725f49-BYSFZFnqB13RWjAkvPRkQzzyCcs\"","referer":"https://admin.pragyacode.com/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Microsoft Edge\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"https://admin.pragyacode.com","sec-fetch-site":"same-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/quotation/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /Vendor/GetVendor from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"5e024-SR6W4Yi6C3tmorWbbr88rinzBBk\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"puneet@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/Vendor/GetVendor"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /project/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"c0dae-VBLLPuq2Y2+8GsN3VY8usUye1WI\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"puneet@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /employee/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /notification/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"bd-83nw+KB4L3uzT/zh+vXArOCGFzQ\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"puneet@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/notification/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /payment/requests?email=puneet@pragyavani.com from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"8dce4-dLYAymKeY+Py+mbpEE97dAvUHBs\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"puneet@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/payment/requests?email=puneet@pragyavani.com"}
+Fetching payment requests for email: puneet@pragyavani.com
+Payment requests fetched: 1439 records
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /employee/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"ca46-D26z91Iqtf1cb7FMqwociePNqM0\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employee/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /Vendor/GetVendor from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"5e024-SR6W4Yi6C3tmorWbbr88rinzBBk\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"puneet@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/Vendor/GetVendor"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /project/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"c0dae-VBLLPuq2Y2+8GsN3VY8usUye1WI\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"puneet@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/project/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /notification/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"bd-83nw+KB4L3uzT/zh+vXArOCGFzQ\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"puneet@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/notification/getAll"}
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /payment/requests?email=puneet@pragyavani.com from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"8dce4-dLYAymKeY+Py+mbpEE97dAvUHBs\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","user-email":"puneet@pragyavani.com","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/payment/requests?email=puneet@pragyavani.com"}
+Fetching payment requests for email: puneet@pragyavani.com
+CORS Check - Origin: http://localhost:5174, Allowed: Yes
+Request: GET /employeedata/getAll from http://localhost:5174 with headers: {"connection":"keep-alive","content-length":"0","accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hi;q=0.8","host":"backapi.pragyacode.com","if-none-match":"W/\"1af42-RncHFSHk7i4oQXkCKAP8hzumThE\"","referer":"http://localhost:5174/","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36","sec-ch-ua-platform":"\"Windows\"","sec-ch-ua":"\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"","sec-ch-ua-mobile":"?0","origin":"http://localhost:5174","sec-fetch-site":"cross-site","sec-fetch-mode":"cors","sec-fetch-dest":"empty","priority":"u=1, i","x-original-url":"/employeedata/getAll"}
